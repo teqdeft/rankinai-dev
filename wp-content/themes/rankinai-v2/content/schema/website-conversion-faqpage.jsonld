@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://rankinai.com/website-conversion/#faq",
+  "url": "https://rankinai.com/website-conversion/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a good conversion rate for a website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A good conversion rate is one that beats your own baseline, because published averages mix very different sites, offers and traffic sources. A site selling high-value services converts differently from an online shop. That's why CRO work starts by measuring your real call taps, bookings and form submissions, then tracking each change against that number every month."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need more traffic or better conversion?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If visitors already reach your site but few enquire, fix conversion first, because every extra visitor you attract hits the same leaks. If almost nobody arrives, start with visibility. Many sites need some of both, so we look at traffic, conversion tracking and page friction together before recommending where to spend."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will CRO changes affect my SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Done properly, CRO changes support your SEO rather than hurt it. Faster pages, clearer headings and better mobile layouts help visitors and search engines alike. We keep URLs, titles and indexable content stable unless there's a reason to change them, and in-house technical SEO through parent company Teqdeft checks every change that touches how your site is crawled."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does a CRO agency need from us to start?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "To start, a CRO agency needs access to your analytics, your website admin or developer, and a clear definition of what counts as a lead for you, such as a call, booking or form. With RankinAI you also agree the key pages and reporting dates in writing, so changes are approved before they go live and results are measured against a baseline."
+      }
+    }
+  ]
+}

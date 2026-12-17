@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://rankinai.com/questions/#faq",
+  "url": "https://rankinai.com/questions/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does AEO/GEO mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AEO stands for answer engine optimization and GEO for generative engine optimization. Both describe work that makes a business easier for AI assistants and AI answer features to find, understand and cite, in assistants such as ChatGPT, Gemini, Perplexity, Microsoft Copilot and Claude, and in Google AI Overviews, alongside traditional search."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does AI visibility work take to show results?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "How long AI visibility work takes depends on what's broken and how often AI platforms refresh their sources. Fixes to crawler access and on-site facts can be checked as soon as they ship; changes in which businesses AI answers name usually take longer, because they depend on sources outside your site. We re-check the same questions on schedule, so you see exactly when things move."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do reviews and directory listings affect AI answers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, reviews and directory listings can shape AI answers, because AI tools often cite directories, review sites and profiles when they name businesses. Accurate, complete profiles and genuine reviews give them consistent facts to draw on. We list the sources AI tools cite for your questions so you know which profiles matter most, and we never use fake reviews or paid review schemes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does schema markup help with AI visibility?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Schema markup helps by stating your key facts, such as your name, address, services and parent organization, in a format machines read reliably. It doesn't replace clear page copy or trusted third-party sources, but it removes ambiguity. We add and check Organization, FAQ and other relevant schema so it matches the visible text on your pages exactly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can AI tools say wrong things about my business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, AI tools can repeat wrong or outdated facts about a business, such as an old address, a service you no longer offer or details mixed up with a similar name. We test brand questions across AI platforms, log each error with its evidence and likely source, and correct the pages and profiles behind it. Then we re-check to see whether the answer changes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is conversion rate optimization?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Conversion rate optimization is the work of getting more of your existing visitors to take the action you want, such as calling, booking or sending an enquiry. It covers page speed, clear messaging, obvious calls to action, simple forms and accurate tracking. The aim is more enquiries from the traffic you already have, measured against a real baseline."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you measure website conversions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We measure website conversions with Google Analytics 4 events for each action that matters to you: call taps, bookings, form submissions and clicks on key buttons. Before changing anything, we test that each event fires correctly and record a baseline. Every monthly report then compares the same events, so you can see which changes moved the numbers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does page speed affect conversions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, page speed affects conversions, because visitors leave pages that load slowly or jump around while loading, especially on mobile. Speed also feeds Google's Core Web Vitals. We measure load time and layout stability on your key pages, fix the largest causes first, such as heavy images, scripts and fonts, and re-measure after each change."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which pages do you improve first?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We improve the pages closest to an enquiry first: usually your homepage, main service pages, contact page and any page with a form or booking link. Those pages carry the most buyer intent, so fixes there count most. Your analytics and our friction review decide the final order, and we agree it with you in writing before we start."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do AI visibility and CRO work together?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AI visibility gets your business named and your site cited when buyers ask AI tools for options; CRO makes sure those visitors enquire once they arrive. One without the other leaks value: being named means little if your site loses people, and a sharp site needs visitors. RankinAI runs both with the same team and reports on them side by side."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What results can I expect from working with RankinAI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We agree the work with you, check a fixed set of questions on the platforms in your plan, and report whether your business is named, whether your site is cited, which other firms and sources appear, and what changed between checks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does RankinAI cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "RankinAI's cost depends on the scope: which services you need, how many buyer questions and AI platforms we track, and how much fixing your site and profiles need. We don't publish one price because scopes differ. After the first call and the visibility audit, you get a written scope with the cost before any work starts. See How we work for how engagements are scoped."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is RankinAI's team based?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "RankinAI is based in Zirakpur, Punjab, India, with an India-based delivery team and in-house technical SEO and CRO through parent company Teqdeft. We work with clients remotely: calls happen by video, and audits, scopes and reports arrive in writing. Our office address, email and phone number are listed on the contact page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is RankinAI's relationship with Teqdeft?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Teqdeft is RankinAI's parent company. Teqdeft started in 2017; RankinAI started in 2025 and draws on Teqdeft for in-house technical SEO and CRO. For clients, that means crawler fixes, page speed, structured data and conversion work are handled within the same group, with RankinAI as your single point of contact."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get started with RankinAI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "To get started, book a call or request a visibility audit. On the call we learn about your business and agree the right first step; the audit gives you a written baseline and a ranked fix list. If you go ahead, we agree the scope in writing and begin with the fixes that matter most."
+      }
+    }
+  ]
+}
