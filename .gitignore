@@ -1,0 +1,19 @@
+# Server settings and secrets: these live on the server only
+/wp-config.php
+/.htaccess
+.env
+.env.*
+
+# Created by the running site
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/debug.log
+
+# Local tooling, dumps and OS files
+node_modules/
+*.sql
+*.log
+.DS_Store
+Thumbs.db
