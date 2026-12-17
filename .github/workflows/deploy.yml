@@ -64,8 +64,26 @@ jobs:
 
           umask 077
           mkdir -p ~/.ssh
-          # Secrets pasted from Windows can carry CRLF, which breaks the key.
-          printf '%s\n' "$SSH_PRIVATE_KEY" | tr -d '\r' > ~/.ssh/deploy_key
+          # Rebuild the key from its contents, because spaces, blank lines or lost
+          # line breaks from pasting would make it unreadable.
+          key=$(printf '%s' "$SSH_PRIVATE_KEY" | tr -d '[:space:]' |
+            sed -n 's/.*-----BEGINOPENSSHPRIVATEKEY-----\(.*\)-----ENDOPENSSHPRIVATEKEY-----.*/\1/p')
+          if [ -z "$key" ]; then
+            case "$SSH_PRIVATE_KEY" in
+              *'BEGIN RSA PRIVATE KEY'*) why="it is an RSA key, not the rankinai_deploy key" ;;
+              *'BEGIN OPENSSH PRIVATE KEY'*) why="the end of the key is missing" ;;
+              *'END OPENSSH PRIVATE KEY'*) why="the start of the key is missing" ;;
+              *ssh-ed25519* | *ssh-rsa*) why="it is the public key, not the private key" ;;
+              *) why="it does not contain a private key" ;;
+            esac
+            echo "::error::SSH_PRIVATE_KEY is wrong: $why."
+            exit 1
+          fi
+          {
+            echo '-----BEGIN OPENSSH PRIVATE KEY-----'
+            echo "$key" | fold -w 70
+            echo '-----END OPENSSH PRIVATE KEY-----'
+          } > ~/.ssh/deploy_key
           echo "deploy-server $HOST_KEY" > ~/.ssh/known_hosts
           cat > ~/.ssh/config <<EOF
           Host server
@@ -82,7 +100,7 @@ jobs:
 
           # Check the key and the connection now, and name the setting to fix.
           if ! ssh-keygen -y -P '' -f ~/.ssh/deploy_key > ~/.ssh/deploy_key.pub 2> /dev/null; then
-            echo "::error::SSH_PRIVATE_KEY cannot be used: it has a password, or was not pasted in full."
+            echo "::error::SSH_PRIVATE_KEY cannot be used: it has a password, or part of it is missing."
             exit 1
           fi
           if ! ssh server true 2> "$RUNNER_TEMP/ssh-error"; then
