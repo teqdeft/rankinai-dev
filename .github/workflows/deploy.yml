@@ -69,16 +69,34 @@ jobs:
           echo "deploy-server $HOST_KEY" > ~/.ssh/known_hosts
           cat > ~/.ssh/config <<EOF
           Host server
-            HostName $SSH_HOST
+            HostName ${SSH_HOST//[[:space:]]/}
             HostKeyAlias deploy-server
-            User $SSH_USER
-            Port $SSH_PORT
+            User ${SSH_USER//[[:space:]]/}
+            Port ${SSH_PORT//[[:space:]]/}
             IdentityFile ~/.ssh/deploy_key
             IdentitiesOnly yes
             BatchMode yes
             StrictHostKeyChecking yes
             ConnectTimeout 20
           EOF
+
+          # Check the key and the connection now, and name the setting to fix.
+          if ! ssh-keygen -y -P '' -f ~/.ssh/deploy_key > ~/.ssh/deploy_key.pub 2> /dev/null; then
+            echo "::error::SSH_PRIVATE_KEY cannot be used: it has a password, or was not pasted in full."
+            exit 1
+          fi
+          if ! ssh server true 2> "$RUNNER_TEMP/ssh-error"; then
+            case "$(cat "$RUNNER_TEMP/ssh-error")" in
+              *'Permission denied'*) why="login refused. Check SSH_USER, and that this key is authorized in cPanel: $(ssh-keygen -lf ~/.ssh/deploy_key.pub | cut -d' ' -f2)" ;;
+              *'resolve hostname'*) why="SSH_HOST is not a valid server name" ;;
+              *'verification failed'*) why="this is not the server HOST_KEY belongs to. Check SSH_HOST and SSH_PORT" ;;
+              *refused* | *'timed out'* | *reset* | *closed*) why="the server did not answer. Check SSH_HOST, SSH_PORT and the server's firewall" ;;
+              *) why="see the log of this step" ;;
+            esac
+            cat "$RUNNER_TEMP/ssh-error"
+            echo "::error::Could not connect to the server: $why."
+            exit 1
+          fi
 
       - name: Deploy
         env:
@@ -91,7 +109,6 @@ jobs:
               exit 1 ;;
           esac
 
-          ssh server true
           if ! ssh server "test -d '$target'"; then
             echo "::error::The DEPLOY_PATH folder does not exist on the server."
             exit 1
