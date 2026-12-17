@@ -37,6 +37,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
+          fetch-depth: 0 # full history, to see which files were deleted
 
       - name: Check PHP syntax
         run: |
@@ -93,7 +94,8 @@ jobs:
             exit 1
           fi
 
-          # No --delete: uploads, and plugins installed on the server, are kept.
+          # No --delete: it would also remove uploads and plugins installed on the
+          # server. Files deleted from Git are removed separately, further down.
           # The root .htaccess holds cPanel's PHP version setting, so it is never replaced.
           options=(
             --recursive --links --compress --checksum --itemize-changes
@@ -101,6 +103,11 @@ jobs:
             --exclude=/.git/ --exclude=/.github/ --exclude=.gitignore
             --exclude=/wp-config.php --exclude=/.htaccess
             --exclude=/wp-content/uploads/ --exclude=node_modules/
+          )
+          # The same protected paths, for the removal step.
+          keep=(
+            ':(exclude)wp-config.php' ':(exclude).htaccess'
+            ':(exclude)wp-content/uploads' ':(exclude).github'
           )
 
           # WordPress updates itself on the server. If it is ahead of Git, leave
@@ -112,6 +119,30 @@ jobs:
             php -r 'exit(version_compare($argv[1], $argv[2], ">") ? 0 : 1);' "$live_version" "$git_version"; then
             echo "::warning::The server runs WordPress $live_version but Git has $git_version. Deploying wp-content only; update WordPress in Git to match."
             options+=(--exclude=/wp-admin/ --exclude=/wp-includes/ '--exclude=/*.*')
+            keep+=(':(exclude)wp-admin' ':(exclude)wp-includes' ':(exclude,glob)*.*')
           fi
 
           rsync "${options[@]}" ./ "server:$target/"
+
+          # Remove files deleted from Git since the last deploy. The account's home
+          # folder keeps a note of that commit, so anything that was never in Git
+          # is left alone.
+          note=".deployed-commit-${target//\//_}"
+          last=$(ssh server "cat '$note' 2>/dev/null || true")
+          if [ -z "$last" ]; then
+            echo "::notice::First deploy: files deleted from Git before now were not removed from the server."
+          elif ! git cat-file -e "$last^{commit}" 2>/dev/null; then
+            echo "::warning::The last deployed commit is no longer in Git, so no deleted files were removed this time."
+          else
+            removed="$RUNNER_TEMP/removed"
+            git diff --name-only --no-renames --diff-filter=D -z "$last" HEAD -- . "${keep[@]}" > "$removed"
+            if [ -s "$removed" ]; then
+              echo "Removing from the server:"
+              tr '\0' '\n' < "$removed"
+              ssh server "cd '$target' && xargs -0 rm -f --" < "$removed"
+              # Then any folders this left empty.
+              xargs -0 dirname -z -- < "$removed" | sort -zu | sed -z '/^\.$/d' |
+                ssh server "cd '$target' && xargs -0 -r rmdir -p --ignore-fail-on-non-empty -- 2>/dev/null || true"
+            fi
+          fi
+          ssh server "echo '$(git rev-parse HEAD)' > '$note'"
