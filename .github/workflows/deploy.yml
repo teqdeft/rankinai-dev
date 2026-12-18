@@ -1,8 +1,8 @@
 name: Deploy to DEV server (dev.rankinai.com only)
 
-# DEV ONLY. This workflow deploys the feature branch to the dev site
-# (https://dev.rankinai.com/). It never runs from main and it can never target
-# the live site's public_html: the "Dev target guard" step fails the job first.
+# DEV ONLY. This workflow deploys main to the dev site
+# (https://dev.rankinai.com/) and it can never target any other site: it deploys only to the folder cPanel serves dev.rankinai.com
+# from, and the job fails first if the target is anything else.
 # Merging to main and any live deploy happen only with Kulwant's explicit yes.
 #
 # Connection details are repository secrets, not variables, because this repo is
@@ -11,14 +11,15 @@ name: Deploy to DEV server (dev.rankinai.com only)
 #   SSH_HOST         server hostname or IP
 #   SSH_USER         cPanel account username (not root)
 #   SSH_PRIVATE_KEY  private half of the deploy key
-#   DEV_DEPLOY_PATH  the DEV site folder, relative to the account's home, e.g.
-#                    dev.rankinai.com. It must contain "dev" and must not be
-#                    public_html. The live DEPLOY_PATH secret is not used here.
+#   DEV_DEPLOY_PATH  the DEV site folder, relative to the account's home. On this
+#                    server dev.rankinai.com is its own cPanel account, so this is
+#                    public_html. It must be the folder cPanel serves
+#                    dev.rankinai.com from, or nothing is deployed.
 #   SSH_PORT         optional, defaults to 22
 
 on:
   push:
-    branches: [feature/rankinai-v2-dev]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -35,8 +36,8 @@ defaults:
 
 jobs:
   deploy:
-    # A manual run can be started from any branch, so allow only the dev branch.
-    if: github.ref == 'refs/heads/feature/rankinai-v2-dev'
+    # A manual run can be started from any branch, so allow only main.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -51,26 +52,12 @@ jobs:
         run: |
           target="${DEV_DEPLOY_PATH%/}"
           target="${target#./}"
-          base="${target##*/}"
           if [ -z "$target" ]; then
             echo "::error::Repository secret DEV_DEPLOY_PATH is not set. Nothing was deployed."
             exit 1
           fi
-          case "$target" in
-            public_html | */public_html | public_html/. | *'~'*)
-              echo "::error::DEV_DEPLOY_PATH points at public_html (the live site). Refusing to deploy."
-              exit 1 ;;
-          esac
-          if [ "$base" = public_html ]; then
-            echo "::error::DEV_DEPLOY_PATH points at public_html (the live site). Refusing to deploy."
-            exit 1
-          fi
-          case "$target" in
-            *dev*) ;;
-            *)
-              echo "::error::DEV_DEPLOY_PATH does not contain \"dev\". Refusing to deploy."
-              exit 1 ;;
-          esac
+          # Which site the folder belongs to is checked on the server, in the
+          # deploy step: a folder name alone cannot tell dev from live.
 
       - name: Check PHP syntax
         run: |
@@ -158,12 +145,8 @@ jobs:
           target="${target#./}"
           case "$target" in
             '' | . | *..* | *[!A-Za-z0-9._/-]*)
-              echo "::error::DEV_DEPLOY_PATH must be a plain folder path such as dev.rankinai.com."
+              echo "::error::DEV_DEPLOY_PATH must be a plain folder path such as public_html."
               exit 1 ;;
-          esac
-          case "$target" in
-            *dev*) ;;
-            *) echo "::error::DEV_DEPLOY_PATH does not contain \"dev\"."; exit 1 ;;
           esac
 
           if ! ssh server "test -d '$target'"; then
@@ -171,28 +154,18 @@ jobs:
             exit 1
           fi
 
-          # Resolve real paths on the server, so a symlink or an odd path can
-          # never land on the live site: the target must not be public_html, and
-          # must not be a folder that contains public_html.
+          # Deploy only to the folder cPanel serves dev.rankinai.com from, compared
+          # by real path so a symlink cannot point anywhere else. If this account
+          # does not own dev.rankinai.com, cPanel returns no folder and the job stops.
           real_target=$(ssh server "cd '$target' && pwd -P")
-          real_live=$(ssh server "cd public_html 2>/dev/null && pwd -P || true")
+          dev_root=$(ssh server "uapi --output=json DomainInfo single_domain_data domain=dev.rankinai.com" |
+            python3 -c 'import json, sys; print((json.load(sys.stdin)["result"]["data"] or {}).get("documentroot", ""))')
+          real_dev_root=$([ -n "$dev_root" ] && ssh server "cd '$dev_root' && pwd -P" || true)
           echo "Dev target on the server: $real_target"
-          case "$real_target" in
-            */public_html) echo "::error::The dev target resolves to public_html. Refusing to deploy."; exit 1 ;;
-          esac
-          if [ -n "$real_live" ]; then
-            if [ "$real_target" = "$real_live" ]; then
-              echo "::error::The dev target is the live public_html folder. Refusing to deploy."
-              exit 1
-            fi
-            case "$real_live/" in
-              "$real_target"/*) echo "::error::The dev target contains the live public_html folder. Refusing to deploy."; exit 1 ;;
-            esac
+          if [ -z "$real_dev_root" ] || [ "$real_target" != "$real_dev_root" ]; then
+            echo "::error::DEV_DEPLOY_PATH is not the folder cPanel serves dev.rankinai.com from. Refusing to deploy."
+            exit 1
           fi
-          case "${real_target##*/}" in
-            *dev*) ;;
-            *) echo "::error::The dev target folder name does not contain \"dev\" on the server. Refusing to deploy."; exit 1 ;;
-          esac
 
           # No --delete: it would also remove uploads and plugins installed on the
           # server. Files deleted from Git are removed separately, further down.

@@ -27,12 +27,12 @@ the copy files change:
 ## Setting up dev (developer steps)
 
 1. **Deploy target.** `.github/workflows/deploy.yml` deploys pushes to
-   `feature/rankinai-v2-dev` only. Add the repository secret
-   **`DEV_DEPLOY_PATH`** (the dev site folder, relative to the cPanel home,
-   e.g. `dev.rankinai.com`). The job fails before connecting if the secret is
-   empty, is `public_html` or does not contain `dev`, and again on the server
-   if the real path is (or contains) `public_html`. `DEPLOY_PATH` (live) is
-   not used.
+   `main` to the dev site. Add the repository secret **`DEV_DEPLOY_PATH`**:
+   the dev site folder, relative to the cPanel home. dev.rankinai.com is its
+   own cPanel account (`devrankinai`), so this is `public_html`. On the
+   server the job asks cPanel which folder serves dev.rankinai.com and stops
+   unless the target is that folder; the SSH account does not own
+   rankinai.com, so it cannot reach the live site.
 2. **Plugins on dev (not in Git):** ACF Pro must be active. Contact Form 7 is
    optional (see Forms).
 3. Activate **RankinAI v2**, then run **Appearance › RankinAI Setup** (or
