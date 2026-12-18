@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://rankinai.com/about/#webpage",
+      "url": "https://rankinai.com/about/",
+      "name": "About RankinAI",
+      "about": {
+        "@id": "https://rankinai.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://rankinai.com/#organization"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://rankinai.com/about/#kulwant-singh",
+      "name": "Kulwant Singh",
+      "jobTitle": "Founder",
+      "worksFor": {
+        "@id": "https://rankinai.com/#organization"
+      },
+      "url": "https://rankinai.com/about/",
+      "sameAs": [
+        "https://www.linkedin.com/in/kulwant-rankinai/"
+      ],
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://rankinai.com/wp-content/themes/rankinai-v2/assets/img/kulwant-singh-headshot-800.jpg",
+        "width": 800,
+        "height": 800,
+        "caption": "Kulwant Singh, Founder of RankinAI"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://rankinai.com/about/#reena-devi",
+      "name": "Reena Devi",
+      "jobTitle": "Co-founder",
+      "worksFor": {
+        "@id": "https://rankinai.com/#organization"
+      }
+    }
+  ]
+}

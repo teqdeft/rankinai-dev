@@ -1,12 +1,20 @@
-name: Deploy to WHM server
+name: Deploy to DEV server (dev.rankinai.com only)
 
+# DEV ONLY. This workflow deploys main to the dev site
+# (https://dev.rankinai.com/) and it can never target any other site: it deploys only to the folder cPanel serves dev.rankinai.com
+# from, and the job fails first if the target is anything else.
+# Merging to main and any live deploy happen only with Kulwant's explicit yes.
+#
 # Connection details are repository secrets, not variables, because this repo is
 # public and its logs are too: GitHub masks secrets in logs.
 #
 #   SSH_HOST         server hostname or IP
 #   SSH_USER         cPanel account username (not root)
 #   SSH_PRIVATE_KEY  private half of the deploy key
-#   DEPLOY_PATH      site folder, relative to the account's home, e.g. public_html
+#   DEV_DEPLOY_PATH  the DEV site folder, relative to the account's home. On this
+#                    server dev.rankinai.com is its own cPanel account, so this is
+#                    public_html. It must be the folder cPanel serves
+#                    dev.rankinai.com from, or nothing is deployed.
 #   SSH_PORT         optional, defaults to 22
 
 on:
@@ -19,7 +27,7 @@ permissions:
 
 # One deploy at a time; a running deploy is never cut off halfway.
 concurrency:
-  group: deploy
+  group: deploy-dev
   cancel-in-progress: false
 
 defaults:
@@ -28,7 +36,7 @@ defaults:
 
 jobs:
   deploy:
-    # A manual run can be started from any branch, so check it here too.
+    # A manual run can be started from any branch, so allow only main.
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -37,6 +45,19 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0 # full history, to see which files were deleted
+
+      - name: Dev target guard
+        env:
+          DEV_DEPLOY_PATH: ${{ secrets.DEV_DEPLOY_PATH }}
+        run: |
+          target="${DEV_DEPLOY_PATH%/}"
+          target="${target#./}"
+          if [ -z "$target" ]; then
+            echo "::error::Repository secret DEV_DEPLOY_PATH is not set. Nothing was deployed."
+            exit 1
+          fi
+          # Which site the folder belongs to is checked on the server, in the
+          # deploy step: a folder name alone cannot tell dev from live.
 
       - name: Check PHP syntax
         run: |
@@ -53,9 +74,9 @@ jobs:
           # server. It is not a secret. If the server is replaced, update it from:
           #   ssh-keyscan -t ed25519 <host>
           HOST_KEY: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINx+ghL3amQAMnOkrLEZirsjAwNe0MYIhNUf/2Tt6d6P
-          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+          DEV_DEPLOY_PATH: ${{ secrets.DEV_DEPLOY_PATH }}
         run: |
-          for name in SSH_HOST SSH_USER SSH_PRIVATE_KEY DEPLOY_PATH; do
+          for name in SSH_HOST SSH_USER SSH_PRIVATE_KEY DEV_DEPLOY_PATH; do
             if [ -z "${!name}" ]; then
               echo "::error::Repository secret $name is not set."
               exit 1
@@ -116,19 +137,33 @@ jobs:
             exit 1
           fi
 
-      - name: Deploy
+      - name: Deploy (dev only)
         env:
-          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+          DEV_DEPLOY_PATH: ${{ secrets.DEV_DEPLOY_PATH }}
         run: |
-          target="${DEPLOY_PATH%/}"
+          target="${DEV_DEPLOY_PATH%/}"
+          target="${target#./}"
           case "$target" in
             '' | . | *..* | *[!A-Za-z0-9._/-]*)
-              echo "::error::DEPLOY_PATH must be a plain folder path such as public_html."
+              echo "::error::DEV_DEPLOY_PATH must be a plain folder path such as public_html."
               exit 1 ;;
           esac
 
           if ! ssh server "test -d '$target'"; then
-            echo "::error::The DEPLOY_PATH folder does not exist on the server."
+            echo "::error::The DEV_DEPLOY_PATH folder does not exist on the server."
+            exit 1
+          fi
+
+          # Deploy only to the folder cPanel serves dev.rankinai.com from, compared
+          # by real path so a symlink cannot point anywhere else. If this account
+          # does not own dev.rankinai.com, cPanel returns no folder and the job stops.
+          real_target=$(ssh server "cd '$target' && pwd -P")
+          dev_root=$(ssh server "uapi --output=json DomainInfo single_domain_data domain=dev.rankinai.com" |
+            python3 -c 'import json, sys; print((json.load(sys.stdin)["result"]["data"] or {}).get("documentroot", ""))')
+          real_dev_root=$([ -n "$dev_root" ] && ssh server "cd '$dev_root' && pwd -P" || true)
+          echo "Dev target on the server: $real_target"
+          if [ -z "$real_dev_root" ] || [ "$real_target" != "$real_dev_root" ]; then
+            echo "::error::DEV_DEPLOY_PATH is not the folder cPanel serves dev.rankinai.com from. Refusing to deploy."
             exit 1
           fi
 

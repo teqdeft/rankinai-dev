@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": false,
+		"color": {
+			"custom": false,
+			"defaultPalette": false,
+			"palette": [
+				{ "slug": "green", "color": "#22402F", "name": "Green" },
+				{ "slug": "cream", "color": "#F7F4EE", "name": "Cream" },
+				{ "slug": "sand", "color": "#EFEAE0", "name": "Sand" },
+				{ "slug": "ink", "color": "#1A1917", "name": "Ink" },
+				{ "slug": "muted", "color": "#5C5851", "name": "Muted" },
+				{ "slug": "white", "color": "#FFFFFF", "name": "White" }
+			]
+		},
+		"layout": { "contentSize": "720px", "wideSize": "1280px" },
+		"typography": { "customFontSize": false, "dropCap": false }
+	}
+}

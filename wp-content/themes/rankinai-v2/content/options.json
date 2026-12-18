@@ -1,0 +1,61 @@
+{
+ "cta_primary_label": "Book a call",
+ "cta_secondary_label": "Request a visibility audit",
+ "calendly_url": "https://calendly.com/kulwant-saini/rankinai",
+ "audit_url": "/visibility-audit/",
+ "skip_link": "Skip to content",
+ "logo_alt": "RankinAI",
+ "nav": [
+  {
+   "label": "AI Visibility",
+   "url": "/ai-visibility/"
+  },
+  {
+   "label": "Website Conversion",
+   "url": "/website-conversion/"
+  },
+  {
+   "label": "How we work",
+   "url": "/how-we-work/"
+  },
+  {
+   "label": "About",
+   "url": "/about/"
+  },
+  {
+   "label": "Questions",
+   "url": "/questions/"
+  }
+ ],
+ "menu_open_label": "Open menu",
+ "menu_close_label": "Close menu",
+ "booking_title": "See where your business stands today.",
+ "booking_body": "Talk to the team that does the work about AI visibility, website conversion or both. Or start with a written visibility audit and get the facts first.",
+ "footer_brand_line": "Backed by parent company Teqdeft, started in 2017",
+ "address": "Office No. 303, Tricity Plaza, Zirakpur, Punjab 160104, India",
+ "email": "hello@rankinai.com",
+ "phone": "+91 906 9710 000",
+ "phone_href": "tel:+919069710000",
+ "linkedin_url": "https://www.linkedin.com/company/rankinai/",
+ "linkedin_label": "LinkedIn",
+ "linkedin_aria": "RankinAI on LinkedIn",
+ "footer_columns": {
+  "Services": [
+   "AI Visibility",
+   "Website Conversion",
+   "Visibility Audit"
+  ],
+  "Company": [
+   "Book a call",
+   "About",
+   "How we work",
+   "Questions",
+   "Contact"
+  ],
+  "Legal": [
+   "Privacy",
+   "Terms"
+  ]
+ },
+ "copyright": "© {current year} RankinAI. All rights reserved."
+}

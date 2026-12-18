@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://rankinai.com/#faq",
+  "url": "https://rankinai.com/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is RankinAI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "RankinAI (rankinai.com) is an AEO/GEO agency based in Zirakpur, Punjab, India, with an India-based delivery team. It helps businesses get recommended in AI answers and fix conversion rate optimization (CRO). RankinAI started in 2025 and is backed by parent company Teqdeft, which started in 2017, for in-house technical SEO and CRO."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I fix AI visibility or website conversion first?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with whichever loses you more enquiries. If buyers never hear your name in AI answers, begin with AI visibility; if visitors reach your site and leave without enquiring, begin with conversion. Most businesses have some of both, which is why the visibility audit checks AI answers, sources and site friction together and ranks the fixes, so your budget goes where it pays back first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is RankinAI for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "RankinAI is for businesses whose buyers research before they get in touch: they ask an AI assistant, compare a few names and check the website before calling. If you want your business named in those answers and those visits turned into enquiries, RankinAI is built for you. The method is the same for every client; the questions we check are written for your buyers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens on the first call?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On the first call we learn about your business, your buyers and what isn't working, then tell you plainly whether AI visibility, conversion or both should come first. You leave knowing the next step, whether that's a visibility audit, a written scope or nothing yet. There's no pitch deck; it's a working conversation about your business and where enquiries are being lost."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1853 @@
+[
+ {
+  "slug": "",
+  "path": "/",
+  "title": "Home",
+  "parent": "",
+  "settings": {
+   "meta_title": "RankinAI: AI Visibility Agency for AEO/GEO and CRO",
+   "meta_description": "RankinAI is an AI visibility agency that helps businesses get recommended in AI answers and turn more website visitors into enquiries.",
+   "og_title": "",
+   "og_description": "",
+   "og_image": "",
+   "noindex": false,
+   "breadcrumb_label": "",
+   "show_breadcrumb": false,
+   "show_prefooter": true,
+   "schema_type": "home",
+   "last_updated": "",
+   "last_updated_position": "none"
+  },
+  "sections": [
+   {
+    "acf_fc_layout": "hero",
+    "anchor_id": "",
+    "variant": "split",
+    "eyebrow": "AI visibility agency · AEO/GEO + CRO",
+    "heading": "The AI visibility agency that also fixes conversion",
+    "lead": "",
+    "body": "RankinAI (rankinai.com) is an AEO/GEO agency based in Zirakpur, Punjab, India, with an India-based delivery team. It helps businesses get recommended in AI answers and fix conversion rate optimization (CRO). RankinAI started in 2025 and is backed by parent company Teqdeft, which started in 2017, for in-house technical SEO and CRO.",
+    "primary_cta": true,
+    "secondary_cta": true,
+    "ticks": [
+     {
+      "text": "Every finding and plan in writing"
+     },
+     {
+      "text": "Same questions checked every time"
+     },
+     {
+      "text": "In-house technical SEO and CRO"
+     }
+    ],
+    "visual": "journey",
+    "visual_title": "",
+    "visual_items": [
+     {
+      "text": "Buyer asks an AI assistant"
+     },
+     {
+      "text": "Business named and cited"
+     },
+     {
+      "text": "Visitor lands"
+     },
+     {
+      "text": "Call booked"
+     }
+    ],
+    "bullets_intro": "",
+    "bullets": [],
+    "text_link_label": "",
+    "text_link_url": "",
+    "pills": [],
+    "receipt": "",
+    "receipt_copy": "",
+    "list_intro": "",
+    "steps": [],
+    "outro": "",
+    "links": []
+   },
+   {
+    "acf_fc_layout": "problem_router",
+    "anchor_id": "",
+    "heading": "What's getting in the way?",
+    "intro": "Lost enquiries usually come down to one of two problems. Pick the one that sounds like yours.",
+    "cards": [
+     {
+      "title": "AI answers name other firms",
+      "body": "Buyers ask ChatGPT, Gemini or Perplexity who to hire, and your competitors get named instead. We find out why and fix the sources AI tools rely on.",
+      "link_label": "See how AI Visibility (AEO/GEO) works",
+      "link_url": "/ai-visibility/"
+     },
+     {
+      "title": "Visitors arrive but don't enquire",
+      "body": "People reach your website, then leave without calling, booking or filling in a form. We find where your pages lose them and remove the friction.",
+      "link_label": "See how Website Conversion (CRO) works",
+      "link_url": "/website-conversion/"
+     }
+    ],
+    "unsure_text": "Not sure which comes first?",
+    "unsure_link_label": "Request a visibility audit and get the answer in writing.",
+    "unsure_link_url": "/visibility-audit/"
+   },
+   {
+    "acf_fc_layout": "services_grid",
+    "anchor_id": "",
+    "heading": "Two services, one goal: more qualified enquiries",
+    "intro": "AI visibility brings buyers to your name. Conversion work turns them into enquiries. Use one or both.",
+    "cards": [
+     {
+      "title": "AI Visibility (AEO/GEO)",
+      "body": "Get your business named and your website cited when buyers ask ChatGPT, Gemini, Perplexity or Google AI Overviews who to hire.",
+      "items": [
+       {
+        "text": "Crawler access and plain-HTML facts checked on key pages"
+       },
+       {
+        "text": "Fixed buyer questions tested across the AI platforms in your plan"
+       },
+       {
+        "text": "Wrong answers and mismatched details traced and corrected"
+       }
+      ],
+      "link_label": "Explore AI Visibility (AEO/GEO)",
+      "link_url": "/ai-visibility/"
+     },
+     {
+      "title": "Website Conversion (CRO)",
+      "body": "Turn more of the visitors you already get into calls, bookings and enquiries, with faster pages, clearer next steps and simpler forms.",
+      "items": [
+       {
+        "text": "Call taps, bookings and form submissions tracked and tested in GA4"
+       },
+       {
+        "text": "Speed, calls to action and forms fixed on key pages"
+       },
+       {
+        "text": "Monthly report on enquiries against your starting baseline"
+       }
+      ],
+      "link_label": "Explore Website Conversion (CRO)",
+      "link_url": "/website-conversion/"
+     }
+    ]
+   },
+   {
+    "acf_fc_layout": "deliverables",
+    "anchor_id": "",
+    "heading": "What you get in writing",
+    "intro": "No vague dashboards. Every stage ends with a document you can check our work against.",
+    "cards": [
+     {
+      "title": "Agreed question set",
+      "body": "The fixed list of buyer questions and AI platforms we check, agreed with you up front, so every report compares like with like."
+     },
+     {
+      "title": "Baseline visibility report",
+      "body": "A dated record of which questions name your business, which cite your site, and which other firms and sources appear on each platform checked."
+     },
+     {
+      "title": "Prioritized fix list",
+      "body": "Every issue we find, ranked by impact and effort, with an owner for each fix: our team, your team or a third-party profile."
+     },
+     {
+      "title": "Written scope and plan",
+      "body": "What we will do, in what order, what we need from you and when you get reports, written down before delivery starts."
+     },
+     {
+      "title": "Source and profile corrections",
+      "body": "The website, directory and profile pages with wrong or missing facts, with the exact correction for each, ready for you to approve."
+     },
+     {
+      "title": "Monthly change report",
+      "body": "Each check set against the last one: where you are named, where you are cited, which sources moved, and what we shipped that month."
+     }
+    ],
+    "style": "numbered",
+    "columns": "3",
+    "inline_cta": false,
+    "inline_cta_text": "",
+    "inline_cta_link_label": ""
+   },
+   {
+    "acf_fc_layout": "process_timeline",
+    "anchor_id": "",
+    "heading": "How it works",
+    "intro": "",
+    "steps": [
+     {
+      "title": "Book a call",
+      "body": "Tell us about your business, your buyers and what isn't working. We ask the questions that decide where to start, and give you a straight answer."
+     },
+     {
+      "title": "Get the visibility audit",
+      "body": "We check how AI assistants and search see your business, then hand you the findings, scores with raw counts and a ranked fix list in writing."
+     },
+     {
+      "title": "Agree the plan",
+      "body": "We agree the buyer questions, the platforms, the fixes and who does what, all set out in a written scope you approve."
+     },
+     {
+      "title": "Fix and track",
+      "body": "We ship the agreed fixes, re-check the same questions on schedule and send a written report on what changed every month."
+     }
+    ],
+    "style": "accordion",
+    "link_label": "See the full process",
+    "link_url": "/how-we-work/"
+   },
+   {
+    "acf_fc_layout": "trust_path",
+    "anchor_id": "",
+    "heading": "Who does the work",
+    "intro": "",
+    "steps": [
+     {
+      "title": "Your first call",
+      "body": "You talk through your business, buyers and goals, and leave knowing whether AI visibility, conversion or both should come first."
+     },
+     {
+      "title": "Your visibility audit",
+      "body": "We check how AI assistants and search see your business, then hand you the findings and a ranked fix list in writing."
+     },
+     {
+      "title": "Your delivery team",
+      "body": "Our India-based delivery team runs the checks, writes the reports and ships the agreed fixes, with one point of contact throughout."
+     },
+     {
+      "title": "Parent company Teqdeft",
+      "body": "Teqdeft, started in 2017, is RankinAI's parent company. It gives us in-house technical SEO and CRO, so fixes stay inside one group."
+     }
+    ]
+   },
+   {
+    "acf_fc_layout": "faq",
+    "anchor_id": "",
+    "heading": "Questions about RankinAI",
+    "faq_schema": true,
+    "first_open": true,
+    "items": [
+     {
+      "question": "What is RankinAI?",
+      "answer": "RankinAI (rankinai.com) is an AEO/GEO agency based in Zirakpur, Punjab, India, with an India-based delivery team. It helps businesses get recommended in AI answers and fix conversion rate optimization (CRO). RankinAI started in 2025 and is backed by parent company Teqdeft, which started in 2017, for in-house technical SEO and CRO.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "Should I fix AI visibility or website conversion first?",
+      "answer": "Start with whichever loses you more enquiries. If buyers never hear your name in AI answers, begin with AI visibility; if visitors reach your site and leave without enquiring, begin with conversion. Most businesses have some of both, which is why the visibility audit checks AI answers, sources and site friction together and ranks the fixes, so your budget goes where it pays back first.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "Who is RankinAI for?",
+      "answer": "RankinAI is for businesses whose buyers research before they get in touch: they ask an AI assistant, compare a few names and check the website before calling. If you want your business named in those answers and those visits turned into enquiries, RankinAI is built for you. The method is the same for every client; the questions we check are written for your buyers.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "What happens on the first call?",
+      "answer": "On the first call we learn about your business, your buyers and what isn't working, then tell you plainly whether AI visibility, conversion or both should come first. You leave knowing the next step, whether that's a visibility audit, a written scope or nothing yet. There's no pitch deck; it's a working conversation about your business and where enquiries are being lost.",
+      "skip_in_schema": false
+     }
+    ],
+    "cta_every_n": 0,
+    "cta_text": "",
+    "link_label": "See all 15 questions",
+    "link_url": "/questions/",
+    "related_label": "",
+    "related": []
+   },
+   {
+    "acf_fc_layout": "booking_block",
+    "anchor_id": "",
+    "title": "",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "slug": "ai-visibility",
+  "path": "/ai-visibility/",
+  "title": "AI Visibility",
+  "parent": "",
+  "settings": {
+   "meta_title": "AI Visibility (AEO/GEO) Agency Services | RankinAI",
+   "meta_description": "RankinAI is an AEO/GEO agency that checks what ChatGPT, Gemini, Perplexity and AI Overviews say about your business, then fixes what's missing.",
+   "og_title": "",
+   "og_description": "",
+   "og_image": "",
+   "noindex": false,
+   "breadcrumb_label": "AI Visibility (AEO/GEO)",
+   "show_breadcrumb": true,
+   "show_prefooter": true,
+   "schema_type": "service",
+   "last_updated": "",
+   "last_updated_position": "hero"
+  },
+  "sections": [
+   {
+    "acf_fc_layout": "hero",
+    "anchor_id": "",
+    "variant": "split",
+    "eyebrow": "AEO agency · GEO agency",
+    "heading": "AI Visibility (AEO/GEO)",
+    "lead": "",
+    "body": "AI visibility is how often AI assistants and AI search features name your business and cite your website when buyers ask who to hire. RankinAI works as an AEO agency (answer engine optimization) and GEO agency (generative engine optimization): we check a fixed set of buyer questions, fix the facts and sources AI tools use, and report what changes.",
+    "primary_cta": true,
+    "secondary_cta": true,
+    "ticks": [],
+    "visual": "checklist",
+    "visual_title": "Sample check",
+    "visual_items": [
+     {
+      "text": "Buyer question"
+     },
+     {
+      "text": "Business named"
+     },
+     {
+      "text": "Site cited"
+     },
+     {
+      "text": "Other firms named"
+     },
+     {
+      "text": "Sources cited"
+     }
+    ],
+    "bullets_intro": "",
+    "bullets": [],
+    "text_link_label": "",
+    "text_link_url": "",
+    "pills": [],
+    "receipt": "",
+    "receipt_copy": "",
+    "list_intro": "",
+    "steps": [],
+    "outro": "",
+    "links": []
+   },
+   {
+    "acf_fc_layout": "problem_router",
+    "anchor_id": "",
+    "heading": "Why AI answers skip a business",
+    "intro": "AI tools name the businesses they can find, read and confirm. When one of those breaks, someone else gets the mention.",
+    "cards": [
+     {
+      "title": "AI can't confirm your facts",
+      "body": "Your name, services, location and contact details differ across your site and profiles, so AI tools can't tell which version to trust.",
+      "link_label": "",
+      "link_url": ""
+     },
+     {
+      "title": "Others own the cited sources",
+      "body": "AI answers lean on directories, review sites and articles. If your business is missing or thin there, the firms that are present get named.",
+      "link_label": "",
+      "link_url": ""
+     },
+     {
+      "title": "Key pages are hard to read",
+      "body": "Core facts sit in images, scripts or vague copy, or AI crawlers are blocked, so AI tools can't pull a clear answer from your site.",
+      "link_label": "",
+      "link_url": ""
+     }
+    ],
+    "unsure_text": "",
+    "unsure_link_label": "",
+    "unsure_link_url": ""
+   },
+   {
+    "acf_fc_layout": "deliverables",
+    "anchor_id": "",
+    "heading": "What you get from AI visibility work",
+    "intro": "Six pieces of work, each with a written output you can check.",
+    "cards": [
+     {
+      "title": "AI crawler access check",
+      "body": "We confirm whether OAI-SearchBot, ChatGPT-User, PerplexityBot, Googlebot and other AI crawlers can reach your public pages, and list anything that blocks them."
+     },
+     {
+      "title": "Plain-HTML fact check",
+      "body": "We test whether your core facts, such as who you are, what you do, where you work and how to reach you, read clearly in plain HTML."
+     },
+     {
+      "title": "Buyer question testing",
+      "body": "We run your agreed buyer questions across the AI platforms in your plan and record who gets named, whether you're cited and which sources appear."
+     },
+     {
+      "title": "Wrong AI answer tracking",
+      "body": "We flag false or outdated claims AI tools make about your business, with the evidence, severity, likely source and the route to correct it."
+     },
+     {
+      "title": "Entity consistency fixes",
+      "body": "We compare your name, address, phone, services and description across your site and key profiles, and correct every mismatch you approve."
+     },
+     {
+      "title": "Cited-source target list",
+      "body": "We list the sites AI tools cite for your questions, so profile work and genuine placements go where they influence answers most."
+     }
+    ],
+    "style": "numbered",
+    "columns": "3",
+    "inline_cta": true,
+    "inline_cta_text": "Ready to see where you stand?",
+    "inline_cta_link_label": "or request a visibility audit"
+   },
+   {
+    "acf_fc_layout": "options_comparison",
+    "anchor_id": "",
+    "heading": "Is it worth hiring an agency to get into AI search results?",
+    "intro": "It's worth hiring an agency when AI answers already shape who your buyers call and you don't have the time or tools to test, fix and track them yourself. What matters is method: a fixed question set, written findings, and fixes that cover your site, profiles and cited sources. Here's how the options compare.",
+    "columns": [
+     {
+      "label": "Criteria"
+     },
+     {
+      "label": "Do it yourself"
+     },
+     {
+      "label": "General agency or tool"
+     },
+     {
+      "label": "RankinAI"
+     }
+    ],
+    "rows": [
+     {
+      "criterion": "Checking AI answers",
+      "diy": "A few questions typed by hand, when there's time",
+      "general": "Prompt-tracking software, or AI added to an SEO package",
+      "rankinai": "An agreed, fixed question set checked on the platforms in your plan"
+     },
+     {
+      "criterion": "Wrong facts about you",
+      "diy": "Spotted only if you ask the right question",
+      "general": "Often shown as a score without a correction route",
+      "rankinai": "Each error logged with evidence, likely source and the fix"
+     },
+     {
+      "criterion": "Crawler and HTML fixes",
+      "diy": "Needs a developer and time to diagnose",
+      "general": "Often a separate technical SEO project",
+      "rankinai": "Checked in the audit; fixed with in-house technical SEO via parent company Teqdeft"
+     },
+     {
+      "criterion": "Sources AI cites",
+      "diy": "Hard to see which sites shape answers",
+      "general": "Citations may be listed; next steps left to you",
+      "rankinai": "Cited-source target list tied to your questions"
+     },
+     {
+      "criterion": "Reporting",
+      "diy": "Notes and screenshots, if kept",
+      "general": "Dashboards and visibility scores",
+      "rankinai": "Written monthly report: named, cited, sources, what changed"
+     },
+     {
+      "criterion": "Turning visits into enquiries",
+      "diy": "Handled separately, if at all",
+      "general": "Usually a different vendor",
+      "rankinai": "Website Conversion (CRO) from the same team"
+     }
+    ]
+   },
+   {
+    "acf_fc_layout": "process_timeline",
+    "anchor_id": "",
+    "heading": "How do I get my business recommended by ChatGPT?",
+    "intro": "To get your business recommended by ChatGPT, make your facts easy for it to find and confirm: let its search crawler reach your site, state who you are and what you do in plain text, keep details consistent everywhere, and earn a presence on the sources it cites. Here is how we run that work.",
+    "steps": [
+     {
+      "title": "Agree your question set",
+      "body": "We agree the buyer questions that matter to your business and the AI platforms to check, then record the starting answers as your baseline."
+     },
+     {
+      "title": "Fix access and facts",
+      "body": "We clear crawler blocks, put core facts in plain HTML and correct mismatched details across your site and profiles, with your approval."
+     },
+     {
+      "title": "Strengthen cited sources",
+      "body": "We work through the sources AI tools cite for your questions: profiles to complete, listings to correct and genuine placements worth earning."
+     },
+     {
+      "title": "Re-check and report",
+      "body": "We re-run the same questions on schedule and report where you're named, where you're cited and what changed since the last check."
+     }
+    ],
+    "style": "grid",
+    "link_label": "",
+    "link_url": ""
+   },
+   {
+    "acf_fc_layout": "faq",
+    "anchor_id": "",
+    "heading": "AI visibility questions",
+    "faq_schema": true,
+    "first_open": true,
+    "items": [
+     {
+      "question": "How do I get cited in Google AI Overviews?",
+      "answer": "To get cited in Google AI Overviews, make sure Google can crawl and index your key pages, answer common buyer questions clearly in plain text near the top of the page, and keep your facts consistent across your site and profiles. AI Overviews link to pages Google already indexes, so solid technical SEO and specific answers come first. We check which of your questions show an AI Overview and which sources it cites.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "What does an AEO/GEO agency do?",
+      "answer": "An AEO/GEO agency makes your business easier for AI assistants and AI search features to find, understand and cite. At RankinAI that means checking a fixed set of buyer questions across AI platforms, fixing crawler access and plain-HTML facts, correcting wrong or mismatched details, building presence on the sources AI tools cite, and reporting each month on where you're named and cited.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "What should a business do to get mentioned by Perplexity and Gemini?",
+      "answer": "A business that wants mentions in Perplexity and Gemini should make its website easy to crawl and quote, publish clear answers to the questions buyers ask, and be present and accurate on the sources those tools cite. Perplexity shows its sources with each answer, so checking which sites it cites for your questions shows where to focus. Gemini draws on Google Search, so your Google presence matters too.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "How is AI visibility different from SEO?",
+      "answer": "SEO aims to rank your pages in search results; AI visibility aims to get your business named and your site cited inside AI answers. The two overlap, because AI tools lean on crawlable, well-structured pages and trusted sources. The difference is what we measure: instead of positions, we track whether you're named, whether you're cited and which sources appear for a fixed set of buyer questions.",
+      "skip_in_schema": false
+     }
+    ],
+    "cta_every_n": 0,
+    "cta_text": "",
+    "link_label": "",
+    "link_url": "",
+    "related_label": "Related service:",
+    "related": [
+     {
+      "label": "Website Conversion (CRO)",
+      "url": "/website-conversion/"
+     },
+     {
+      "label": "How we work",
+      "url": "/how-we-work/"
+     },
+     {
+      "label": "All questions",
+      "url": "/questions/"
+     }
+    ]
+   },
+   {
+    "acf_fc_layout": "booking_block",
+    "anchor_id": "",
+    "title": "",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "slug": "website-conversion",
+  "path": "/website-conversion/",
+  "title": "Website Conversion",
+  "parent": "",
+  "settings": {
+   "meta_title": "Website Conversion (CRO) Agency Services | RankinAI",
+   "meta_description": "Conversion rate optimization (CRO) from a CRO agency with in-house technical SEO: faster pages, clearer calls to action and simpler forms.",
+   "og_title": "",
+   "og_description": "",
+   "og_image": "",
+   "noindex": false,
+   "breadcrumb_label": "Website Conversion (CRO)",
+   "show_breadcrumb": true,
+   "show_prefooter": true,
+   "schema_type": "service",
+   "last_updated": "",
+   "last_updated_position": "hero"
+  },
+  "sections": [
+   {
+    "acf_fc_layout": "hero",
+    "anchor_id": "",
+    "variant": "split",
+    "eyebrow": "CRO agency",
+    "heading": "Website Conversion (CRO)",
+    "lead": "",
+    "body": "Conversion rate optimization (CRO) is the work of turning more of your existing visitors into calls, bookings and enquiries. As a CRO agency backed by parent company Teqdeft, RankinAI finds where your pages lose people, fixes speed, clarity and form friction, and tracks every conversion so you can see what changed.",
+    "primary_cta": true,
+    "secondary_cta": true,
+    "ticks": [],
+    "visual": "checklist",
+    "visual_title": "Sample check",
+    "visual_items": [
+     {
+      "text": "Page speed"
+     },
+     {
+      "text": "Clear next step"
+     },
+     {
+      "text": "Form friction"
+     },
+     {
+      "text": "Tracking in place"
+     }
+    ],
+    "bullets_intro": "",
+    "bullets": [],
+    "text_link_label": "",
+    "text_link_url": "",
+    "pills": [],
+    "receipt": "",
+    "receipt_copy": "",
+    "list_intro": "",
+    "steps": [],
+    "outro": "",
+    "links": []
+   },
+   {
+    "acf_fc_layout": "problem_router",
+    "anchor_id": "",
+    "heading": "Where websites lose enquiries",
+    "intro": "Many sites don't need more traffic first. They need to stop losing the visitors they already have.",
+    "cards": [
+     {
+      "title": "Slow pages on mobile",
+      "body": "Pages that load slowly or shift while loading lose visitors before they read a word, especially on phones and weaker connections.",
+      "link_label": "",
+      "link_url": ""
+     },
+     {
+      "title": "No obvious next step",
+      "body": "Visitors can't quickly see what you do, who it's for or what to click, so they leave to compare someone else.",
+      "link_label": "",
+      "link_url": ""
+     },
+     {
+      "title": "Forms that cause friction",
+      "body": "Long forms, unclear fields, errors and surprise steps stop ready buyers at the last moment, and broken tracking hides the loss.",
+      "link_label": "",
+      "link_url": ""
+     }
+    ],
+    "unsure_text": "",
+    "unsure_link_label": "",
+    "unsure_link_url": ""
+   },
+   {
+    "acf_fc_layout": "deliverables",
+    "anchor_id": "",
+    "heading": "What you get from CRO work",
+    "intro": "Six pieces of work, each measured against your starting numbers.",
+    "cards": [
+     {
+      "title": "Conversion tracking you can trust",
+      "body": "We set up and test GA4 events for call taps, bookings and form submissions, so every change is measured against a real baseline."
+     },
+     {
+      "title": "Speed and Core Web Vitals fixes",
+      "body": "We measure load speed and layout stability on your key pages and fix the biggest causes first, starting with the mobile experience."
+     },
+     {
+      "title": "Page-by-page friction review",
+      "body": "A written review of your key pages: where visitors drop off, what confuses them and what to change first, ranked by impact."
+     },
+     {
+      "title": "Clearer calls to action",
+      "body": "We rewrite and reposition calls to action so each page has one obvious next step that matches what the visitor came for."
+     },
+     {
+      "title": "Form and booking fixes",
+      "body": "We cut unnecessary fields, fix errors and smooth the booking flow, so ready buyers finish what they start instead of leaving."
+     },
+     {
+      "title": "Monthly conversion report",
+      "body": "Each month: call taps, bookings and form submissions against the previous month, what we changed, and what we work on next."
+     }
+    ],
+    "style": "numbered",
+    "columns": "3",
+    "inline_cta": true,
+    "inline_cta_text": "Ready to see where you stand?",
+    "inline_cta_link_label": "or request a visibility audit"
+   },
+   {
+    "acf_fc_layout": "options_comparison",
+    "anchor_id": "",
+    "heading": "CRO agency, in-house team or a tool?",
+    "intro": "A CRO agency makes sense when enquiries matter to your revenue and nobody in-house has the time to measure, diagnose and fix your pages properly. Tools show you data; an in-house team knows the business. The table shows what each option typically covers, and what you get from RankinAI.",
+    "columns": [
+     {
+      "label": "Criteria"
+     },
+     {
+      "label": "Do it yourself"
+     },
+     {
+      "label": "General agency or tool"
+     },
+     {
+      "label": "RankinAI"
+     }
+    ],
+    "rows": [
+     {
+      "criterion": "Finding the leaks",
+      "diy": "Opinions and a quick look at analytics",
+      "general": "Heatmap or testing software; interpreting it is up to you",
+      "rankinai": "Written page-by-page friction review with ranked fixes"
+     },
+     {
+      "criterion": "Conversion tracking",
+      "diy": "Often incomplete or untested",
+      "general": "Set up once, rarely re-checked",
+      "rankinai": "Call taps, bookings and form events set up and tested in GA4"
+     },
+     {
+      "criterion": "Speed fixes",
+      "diy": "Plugins and trial and error",
+      "general": "Often a separate developer project",
+      "rankinai": "In-house technical SEO and CRO via parent company Teqdeft"
+     },
+     {
+      "criterion": "Calls to action and copy",
+      "diy": "Written by whoever has time",
+      "general": "Templates and generic best practice",
+      "rankinai": "Rewritten so each page has one clear next step"
+     },
+     {
+      "criterion": "Reporting",
+      "diy": "Ad hoc, if at all",
+      "general": "Dashboards with little explanation",
+      "rankinai": "Monthly written report on what changed and why"
+     },
+     {
+      "criterion": "Getting found in AI answers",
+      "diy": "Treated as a separate problem",
+      "general": "Usually a different vendor",
+      "rankinai": "AI Visibility (AEO/GEO) from the same team"
+     }
+    ]
+   },
+   {
+    "acf_fc_layout": "process_timeline",
+    "anchor_id": "",
+    "heading": "How CRO work runs",
+    "intro": "",
+    "steps": [
+     {
+      "title": "Measure what happens now",
+      "body": "We check your tracking, then record current call taps, bookings and form submissions, so every change is measured against a real starting point."
+     },
+     {
+      "title": "Find the biggest leaks",
+      "body": "We review speed, layout, copy, calls to action and forms on your key pages and rank the fixes by impact and effort."
+     },
+     {
+      "title": "Ship the fixes",
+      "body": "We make the agreed changes, or brief your developer in writing, starting with the fixes closest to an enquiry, and only with your approval."
+     },
+     {
+      "title": "Review and repeat",
+      "body": "We compare results against the baseline each month, keep what works and move to the next item on the list."
+     }
+    ],
+    "style": "grid",
+    "link_label": "",
+    "link_url": ""
+   },
+   {
+    "acf_fc_layout": "faq",
+    "anchor_id": "",
+    "heading": "Website conversion questions",
+    "faq_schema": true,
+    "first_open": true,
+    "items": [
+     {
+      "question": "What is a good conversion rate for a website?",
+      "answer": "A good conversion rate is one that beats your own baseline, because published averages mix very different sites, offers and traffic sources. A site selling high-value services converts differently from an online shop. That's why CRO work starts by measuring your real call taps, bookings and form submissions, then tracking each change against that number every month.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "Do I need more traffic or better conversion?",
+      "answer": "If visitors already reach your site but few enquire, fix conversion first, because every extra visitor you attract hits the same leaks. If almost nobody arrives, start with visibility. Many sites need some of both, so we look at traffic, conversion tracking and page friction together before recommending where to spend.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "Will CRO changes affect my SEO?",
+      "answer": "Done properly, CRO changes support your SEO rather than hurt it. Faster pages, clearer headings and better mobile layouts help visitors and search engines alike. We keep URLs, titles and indexable content stable unless there's a reason to change them, and in-house technical SEO through parent company Teqdeft checks every change that touches how your site is crawled.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "What does a CRO agency need from us to start?",
+      "answer": "To start, a CRO agency needs access to your analytics, your website admin or developer, and a clear definition of what counts as a lead for you, such as a call, booking or form. With RankinAI you also agree the key pages and reporting dates in writing, so changes are approved before they go live and results are measured against a baseline.",
+      "skip_in_schema": false
+     }
+    ],
+    "cta_every_n": 0,
+    "cta_text": "",
+    "link_label": "",
+    "link_url": "",
+    "related_label": "Related service:",
+    "related": [
+     {
+      "label": "AI Visibility (AEO/GEO)",
+      "url": "/ai-visibility/"
+     },
+     {
+      "label": "How we work",
+      "url": "/how-we-work/"
+     },
+     {
+      "label": "All questions",
+      "url": "/questions/"
+     }
+    ]
+   },
+   {
+    "acf_fc_layout": "booking_block",
+    "anchor_id": "",
+    "title": "",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "slug": "visibility-audit",
+  "path": "/visibility-audit/",
+  "title": "Visibility Audit",
+  "parent": "",
+  "settings": {
+   "meta_title": "Request a Visibility Audit | RankinAI",
+   "meta_description": "A written audit of how AI assistants and search see your business: crawler access, facts, who gets named and cited, wrong answers, what to fix first.",
+   "og_title": "",
+   "og_description": "",
+   "og_image": "",
+   "noindex": false,
+   "breadcrumb_label": "Visibility Audit",
+   "show_breadcrumb": true,
+   "show_prefooter": true,
+   "schema_type": "webpage",
+   "last_updated": "",
+   "last_updated_position": "none"
+  },
+  "sections": [
+   {
+    "acf_fc_layout": "hero",
+    "anchor_id": "",
+    "variant": "audit",
+    "eyebrow": "",
+    "heading": "Request a visibility audit",
+    "lead": "The visibility audit is a written review of how AI assistants and search see your business, and what to fix first.",
+    "body": "A visibility audit shows whether AI tools can reach and read your website, which businesses ChatGPT, Gemini, Perplexity and Google AI Overviews name for your buyers' questions, which sources they cite, and what they get wrong about you. You get the findings, scores with raw counts and a ranked fix list in writing.",
+    "primary_cta": false,
+    "secondary_cta": false,
+    "ticks": [],
+    "visual": "none",
+    "visual_title": "",
+    "visual_items": [],
+    "bullets_intro": "What we check:",
+    "bullets": [
+     {
+      "text": "AI crawler access and plain-HTML facts on your key pages"
+     },
+     {
+      "text": "Who gets named and cited for your buyers' questions"
+     },
+     {
+      "text": "Wrong or outdated claims about your business"
+     }
+    ],
+    "text_link_label": "Prefer to talk first? Book a call",
+    "text_link_url": "{calendly}",
+    "pills": [],
+    "receipt": "",
+    "receipt_copy": "",
+    "list_intro": "",
+    "steps": [],
+    "outro": "",
+    "links": []
+   },
+   {
+    "acf_fc_layout": "audit_form",
+    "anchor_id": "audit-form",
+    "url_label": "Website URL",
+    "url_placeholder": "https://yourwebsite.com",
+    "email_label": "Email",
+    "email_placeholder": "you@company.com",
+    "details_summary": "Add name & question (optional)",
+    "name_label": "Name",
+    "question_label": "What do you most want to know?",
+    "submit_label": "Request a visibility audit",
+    "note_text": "We reply within one business day",
+    "note_link_label": "Privacy",
+    "error_url": "Please enter your website address.",
+    "error_email": "Please enter a valid email address."
+   },
+   {
+    "acf_fc_layout": "deliverables",
+    "anchor_id": "",
+    "heading": "What the audit covers",
+    "intro": "",
+    "cards": [
+     {
+      "title": "Access and readability",
+      "body": "Whether AI crawlers can reach your public pages, whether your site appears in Common Crawl, and whether your core facts read clearly in plain HTML."
+     },
+     {
+      "title": "Named and cited",
+      "body": "Your agreed buyer questions run across several AI assistants, with counts of who gets named, whether your site is cited and which sources appear."
+     },
+     {
+      "title": "Accuracy and consistency",
+      "body": "False or outdated claims about your business, plus mismatched name, address, phone and service details across your site and key profiles."
+     },
+     {
+      "title": "Ranked fix list",
+      "body": "Quick fixes, content fixes and source targets ranked by impact, so you know what to do first and what needs ongoing watching."
+     }
+    ],
+    "style": "numbered",
+    "columns": "4",
+    "inline_cta": false,
+    "inline_cta_text": "",
+    "inline_cta_link_label": ""
+   },
+   {
+    "acf_fc_layout": "process_timeline",
+    "anchor_id": "",
+    "heading": "What happens after you submit",
+    "intro": "",
+    "steps": [
+     {
+      "title": "You send your website",
+      "body": "You share your website and email, plus any question you want answered. We then confirm your business details and the buyer questions to test."
+     },
+     {
+      "title": "We run the checks",
+      "body": "We test access, facts, accuracy and your agreed questions across AI assistants, recording the date and every answer as evidence."
+     },
+     {
+      "title": "You get the report",
+      "body": "You receive the written report with scores, raw counts and a ranked fix list, and we walk you through it on a call."
+     }
+    ],
+    "style": "cards",
+    "link_label": "",
+    "link_url": ""
+   },
+   {
+    "acf_fc_layout": "faq",
+    "anchor_id": "",
+    "heading": "Visibility audit questions",
+    "faq_schema": true,
+    "first_open": true,
+    "items": [
+     {
+      "question": "Who should request a visibility audit?",
+      "answer": "Request a visibility audit if you want to know how AI assistants and search describe your business before you spend on fixes. It suits owners who suspect competitors are being named instead of them, who see traffic but few enquiries, or who want a written baseline. The audit tells you what to fix first, whether you work with us afterwards or not.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "What do I need to provide for the audit?",
+      "answer": "You only need your website address and an email to request the audit. Adding your name and the question you most want answered helps us focus. Before testing, we confirm your business details, services and locations with you, and if you can share read-only access to server or CDN logs, we use it to check AI crawler visits more precisely.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "Which AI assistants does the audit check?",
+      "answer": "The audit checks the main AI assistants and AI search features buyers use, such as ChatGPT, Gemini, Perplexity, Microsoft Copilot and Google AI Overviews. The report lists exactly which platforms were checked, on which dates, and any that couldn't be queried, so every count has a clear denominator and you can repeat the same checks later.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "What happens after the audit?",
+      "answer": "After the audit, we walk you through the findings and the ranked fix list on a call. You can act on it with your own team, or ask us to scope the work in writing. AI answers and third-party pages change over time, so ongoing monitoring re-runs the same checks each month, flags new errors and reports what changed.",
+      "skip_in_schema": false
+     }
+    ],
+    "cta_every_n": 0,
+    "cta_text": "",
+    "link_label": "",
+    "link_url": "",
+    "related_label": "",
+    "related": []
+   },
+   {
+    "acf_fc_layout": "booking_block",
+    "anchor_id": "",
+    "title": "",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "slug": "booked",
+  "path": "/visibility-audit/booked/",
+  "title": "Audit Request Received",
+  "parent": "visibility-audit",
+  "settings": {
+   "meta_title": "Audit Request Received | RankinAI",
+   "meta_description": "Your visibility audit request has reached RankinAI. Here is what happens next.",
+   "og_title": "",
+   "og_description": "",
+   "og_image": "",
+   "noindex": true,
+   "breadcrumb_label": "",
+   "show_breadcrumb": false,
+   "show_prefooter": false,
+   "schema_type": "webpage",
+   "last_updated": "",
+   "last_updated_position": "none"
+  },
+  "sections": [
+   {
+    "acf_fc_layout": "hero",
+    "anchor_id": "",
+    "variant": "centred",
+    "eyebrow": "",
+    "heading": "Thanks. Your audit request is in.",
+    "lead": "",
+    "body": "",
+    "primary_cta": true,
+    "secondary_cta": false,
+    "ticks": [],
+    "visual": "none",
+    "visual_title": "",
+    "visual_items": [],
+    "bullets_intro": "",
+    "bullets": [],
+    "text_link_label": "",
+    "text_link_url": "",
+    "pills": [],
+    "receipt": "We've received your visibility audit request for {submitted website URL}.",
+    "receipt_copy": "A copy of your details has gone to {submitted email}.",
+    "list_intro": "What happens next:",
+    "steps": [
+     {
+      "text": "We confirm your business details and the questions to test."
+     },
+     {
+      "text": "We run the checks and record every answer as evidence."
+     },
+     {
+      "text": "We send your written report and walk you through it."
+     }
+    ],
+    "outro": "Want to talk it through sooner?",
+    "links": [
+     {
+      "label": "Back to the homepage",
+      "url": "/"
+     },
+     {
+      "label": "See how we work",
+      "url": "/how-we-work/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "how-we-work",
+  "path": "/how-we-work/",
+  "title": "How we work",
+  "parent": "",
+  "settings": {
+   "meta_title": "How We Work: Process and Engagement Scope | RankinAI",
+   "meta_description": "How RankinAI engagements run, from first call and visibility audit to a written scope, delivery and monthly reports. No surprises, all in writing.",
+   "og_title": "",
+   "og_description": "",
+   "og_image": "",
+   "noindex": false,
+   "breadcrumb_label": "How we work",
+   "show_breadcrumb": true,
+   "show_prefooter": true,
+   "schema_type": "webpage",
+   "last_updated": "",
+   "last_updated_position": "hero"
+  },
+  "sections": [
+   {
+    "acf_fc_layout": "hero",
+    "anchor_id": "",
+    "variant": "page",
+    "eyebrow": "",
+    "heading": "How RankinAI engagements work",
+    "lead": "",
+    "body": "Every RankinAI engagement follows the same path: a first call, a visibility audit, a written scope, delivery, and monthly tracking against a fixed set of questions. You know what we'll do, what we need from you and what you'll get in writing before work starts, and every report compares like with like.",
+    "primary_cta": true,
+    "secondary_cta": true,
+    "ticks": [],
+    "visual": "none",
+    "visual_title": "",
+    "visual_items": [],
+    "bullets_intro": "",
+    "bullets": [],
+    "text_link_label": "",
+    "text_link_url": "",
+    "pills": [],
+    "receipt": "",
+    "receipt_copy": "",
+    "list_intro": "",
+    "steps": [],
+    "outro": "",
+    "links": []
+   },
+   {
+    "acf_fc_layout": "process_timeline",
+    "anchor_id": "",
+    "heading": "From first call to monthly reports",
+    "intro": "",
+    "steps": [
+     {
+      "title": "Your first call",
+      "body": "You tell us about your business, buyers and goals. We ask what's working and what isn't. You get a clear view of what should come first."
+     },
+     {
+      "title": "Your visibility audit",
+      "body": "We check access, facts, accuracy and who gets named and cited for your buyers' questions. You get a written report and a ranked fix list."
+     },
+     {
+      "title": "Scope and plan in writing",
+      "body": "We agree the question set, platforms, fixes, owners and reporting dates. You approve a written scope before any delivery work begins."
+     },
+     {
+      "title": "We ship the fixes",
+      "body": "We fix access, facts, pages, profiles and conversion issues in the agreed order. You approve anything that changes your site or public profiles."
+     },
+     {
+      "title": "Monthly tracking and reporting",
+      "body": "We re-check the same questions and conversion numbers on schedule. You get a written report on what changed, what we shipped and what comes next."
+     }
+    ],
+    "style": "rows",
+    "link_label": "",
+    "link_url": ""
+   },
+   {
+    "acf_fc_layout": "deliverables",
+    "anchor_id": "",
+    "heading": "What you get in writing",
+    "intro": "No vague dashboards. Every stage ends with a document you can check our work against.",
+    "cards": [
+     {
+      "title": "Agreed question set",
+      "body": "The fixed list of buyer questions and AI platforms we check, agreed with you up front, so every report compares like with like."
+     },
+     {
+      "title": "Baseline visibility report",
+      "body": "A dated record of which questions name your business, which cite your site, and which other firms and sources appear on each platform checked."
+     },
+     {
+      "title": "Prioritized fix list",
+      "body": "Every issue we find, ranked by impact and effort, with an owner for each fix: our team, your team or a third-party profile."
+     },
+     {
+      "title": "Written scope and plan",
+      "body": "What we will do, in what order, what we need from you and when you get reports, written down before delivery starts."
+     },
+     {
+      "title": "Source and profile corrections",
+      "body": "The website, directory and profile pages with wrong or missing facts, with the exact correction for each, ready for you to approve."
+     },
+     {
+      "title": "Monthly change report",
+      "body": "Each check set against the last one: where you are named, where you are cited, which sources moved, and what we shipped that month."
+     }
+    ],
+    "style": "numbered",
+    "columns": "3",
+    "inline_cta": true,
+    "inline_cta_text": "Ready to see where you stand?",
+    "inline_cta_link_label": "or request a visibility audit"
+   },
+   {
+    "acf_fc_layout": "deliverables",
+    "anchor_id": "scoped",
+    "heading": "How engagements are scoped",
+    "intro": "Engagements are scoped around three things: which services you need, how many buyer questions and AI platforms we track, and how much work your site and profiles need. We agree all three after the first call and the audit, and put them in a written scope, so you pay for the job in front of you, not a package.",
+    "cards": [
+     {
+      "title": "The services you need",
+      "body": "AI Visibility (AEO/GEO), Website Conversion (CRO), or both. The audit shows which comes first, and the scope covers only what you need."
+     },
+     {
+      "title": "Questions and platforms tracked",
+      "body": "The size of your agreed question set and the number of AI platforms checked each month set the tracking and reporting work."
+     },
+     {
+      "title": "How much needs fixing",
+      "body": "The fixes your site, listings and profiles need, and whether our team or your developer ships them, set the delivery effort."
+     }
+    ],
+    "style": "rule",
+    "columns": "3",
+    "inline_cta": false,
+    "inline_cta_text": "",
+    "inline_cta_link_label": ""
+   },
+   {
+    "acf_fc_layout": "trust_path",
+    "anchor_id": "",
+    "heading": "Who does the work",
+    "intro": "",
+    "steps": [
+     {
+      "title": "Your first call",
+      "body": "You talk through your business, buyers and goals, and leave knowing whether AI visibility, conversion or both should come first."
+     },
+     {
+      "title": "Your visibility audit",
+      "body": "We check how AI assistants and search see your business, then hand you the findings and a ranked fix list in writing."
+     },
+     {
+      "title": "Your delivery team",
+      "body": "Our India-based delivery team runs the checks, writes the reports and ships the agreed fixes, with one point of contact throughout."
+     },
+     {
+      "title": "Parent company Teqdeft",
+      "body": "Teqdeft, started in 2017, is RankinAI's parent company. It gives us in-house technical SEO and CRO, so fixes stay inside one group."
+     }
+    ]
+   },
+   {
+    "acf_fc_layout": "faq",
+    "anchor_id": "",
+    "heading": "Questions about working with us",
+    "faq_schema": false,
+    "first_open": true,
+    "items": [
+     {
+      "question": "Do we have to start with a visibility audit?",
+      "answer": "The usual starting point is a visibility audit, because it gives both sides a written baseline and a ranked fix list to scope against. If you already know what you need, for example conversion fixes on specific pages, we can scope that directly after the first call. Either way, the scope is agreed in writing before work begins.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "How long does an engagement last?",
+      "answer": "Engagement length depends on the scope we agree in writing. The audit is a one-off piece of work. Delivery and monthly tracking run for the period set out in your scope, and because AI answers and websites keep changing, tracking is built to continue month by month after the first fixes ship. We review the scope with you as results come in.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "What do you need from our team?",
+      "answer": "We need a named contact, access to your website and analytics, and prompt approval on changes to your site or public profiles. We also ask you to confirm your business facts, services and locations, because those feed every fix. Your scope spells out who does what, so your team knows the time involved before work starts.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "Will you change our website without asking?",
+      "answer": "No. Changes to your website or public profiles go ahead only after you approve them. We share what we plan to change and why, and the monthly report records everything we shipped. If your developer prefers to make the changes, we brief them in writing instead and check the result once it's live.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "Can we change the scope later?",
+      "answer": "Yes. Scope is reviewed as results come in, and you can add or drop a service, change the question set or adjust the platforms we track. Any change is agreed in writing first, so reports stay comparable from month to month and nobody is surprised by what's included or what it involves.",
+      "skip_in_schema": false
+     }
+    ],
+    "cta_every_n": 0,
+    "cta_text": "",
+    "link_label": "",
+    "link_url": "",
+    "related_label": "",
+    "related": []
+   },
+   {
+    "acf_fc_layout": "booking_block",
+    "anchor_id": "",
+    "title": "",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "slug": "about",
+  "path": "/about/",
+  "title": "About",
+  "parent": "",
+  "settings": {
+   "meta_title": "About RankinAI: Founder, Teqdeft and Company Facts",
+   "meta_description": "RankinAI is an AEO/GEO agency in Zirakpur, Punjab, India, backed by parent company Teqdeft. Meet the founder and see how we work.",
+   "og_title": "",
+   "og_description": "",
+   "og_image": "",
+   "noindex": false,
+   "breadcrumb_label": "About",
+   "show_breadcrumb": true,
+   "show_prefooter": true,
+   "schema_type": "about",
+   "last_updated": "",
+   "last_updated_position": "none"
+  },
+  "sections": [
+   {
+    "acf_fc_layout": "hero",
+    "anchor_id": "",
+    "variant": "page",
+    "eyebrow": "",
+    "heading": "About RankinAI",
+    "lead": "",
+    "body": "RankinAI (rankinai.com) is an AEO/GEO agency based in Zirakpur, Punjab, India, with an India-based delivery team. It helps businesses get recommended in AI answers and fix conversion rate optimization (CRO). RankinAI started in 2025 and is backed by parent company Teqdeft, which started in 2017, for in-house technical SEO and CRO.",
+    "primary_cta": true,
+    "secondary_cta": true,
+    "ticks": [],
+    "visual": "none",
+    "visual_title": "",
+    "visual_items": [],
+    "bullets_intro": "",
+    "bullets": [],
+    "text_link_label": "",
+    "text_link_url": "",
+    "pills": [],
+    "receipt": "",
+    "receipt_copy": "",
+    "list_intro": "",
+    "steps": [],
+    "outro": "",
+    "links": []
+   },
+   {
+    "acf_fc_layout": "founder",
+    "anchor_id": "",
+    "heading": "Who runs RankinAI",
+    "bio": "Kulwant Singh is the Founder of RankinAI. He started as a web designer in 2010, spent three years at two agencies, then went freelance on Upwork, where he worked with more than 100 clients. In 2017 he founded Teqdeft, now RankinAI's parent company, and in September 2025 he started RankinAI to answer a question more business owners are asking: when buyers ask AI tools who to hire, why do some firms get named while others are left out? Every RankinAI engagement follows the same method: a fixed set of buyer questions, checked on the platforms in each client's plan, with every finding written down and every change measured. Enquiries and first calls are handled by the RankinAI team, and the India-based delivery team draws on parent company Teqdeft for in-house technical SEO and CRO, so clients get one accountable team from audit to monthly report.",
+    "headshot_alt": "Kulwant Singh, Founder of RankinAI",
+    "facts": [
+     {
+      "label": "Founder",
+      "value": "Kulwant Singh",
+      "url": ""
+     },
+     {
+      "label": "Co-founder",
+      "value": "Reena Devi",
+      "url": ""
+     },
+     {
+      "label": "Founded",
+      "value": "September 2025",
+      "url": ""
+     },
+     {
+      "label": "Parent company",
+      "value": "Teqdeft (started in 2017)",
+      "url": ""
+     },
+     {
+      "label": "Office",
+      "value": "Office No. 303, Tricity Plaza, Zirakpur, Punjab 160104, India",
+      "url": ""
+     },
+     {
+      "label": "Phone",
+      "value": "+91 906 9710 000",
+      "url": "tel:+919069710000"
+     },
+     {
+      "label": "Email",
+      "value": "hello@rankinai.com",
+      "url": "mailto:hello@rankinai.com"
+     },
+     {
+      "label": "LinkedIn (company)",
+      "value": "linkedin.com/company/rankinai",
+      "url": "https://www.linkedin.com/company/rankinai/"
+     },
+     {
+      "label": "LinkedIn (founder)",
+      "value": "linkedin.com/in/kulwant-rankinai",
+      "url": "https://www.linkedin.com/in/kulwant-rankinai/"
+     }
+    ]
+   },
+   {
+    "acf_fc_layout": "trust_path",
+    "anchor_id": "",
+    "heading": "Backed by parent company Teqdeft",
+    "intro": "Teqdeft is RankinAI's parent company. It started in 2017 and gives RankinAI in-house technical SEO and CRO. For clients, that means crawler fixes, page speed, structured data and conversion work are handled inside the same group, with RankinAI as the single point of contact and one written scope covering the lot.",
+    "steps": [
+     {
+      "title": "Teqdeft, started in 2017",
+      "body": "Teqdeft is the parent company behind RankinAI, and the source of our in-house technical SEO and conversion rate optimization capability."
+     },
+     {
+      "title": "In-house technical SEO",
+      "body": "Crawler access, indexing, page speed and structured data are fixed by specialists inside the group, not passed to outside contractors."
+     },
+     {
+      "title": "In-house CRO work",
+      "body": "Tracking, page friction, calls to action and forms are handled by the same group that runs your technical SEO, so fixes don't conflict."
+     },
+     {
+      "title": "RankinAI, started in 2025",
+      "body": "RankinAI runs the AI visibility work, the audits and the reporting, and is your single point of contact for every engagement."
+     }
+    ]
+   },
+   {
+    "acf_fc_layout": "services_grid",
+    "anchor_id": "",
+    "heading": "What we do",
+    "intro": "",
+    "cards": [
+     {
+      "title": "AI Visibility (AEO/GEO)",
+      "body": "Get your business named and your website cited when buyers ask ChatGPT, Gemini, Perplexity or Google AI Overviews who to hire.",
+      "items": [
+       {
+        "text": "Crawler access and plain-HTML facts checked on key pages"
+       },
+       {
+        "text": "Fixed buyer questions tested across the AI platforms in your plan"
+       },
+       {
+        "text": "Wrong answers and mismatched details traced and corrected"
+       }
+      ],
+      "link_label": "Explore AI Visibility (AEO/GEO)",
+      "link_url": "/ai-visibility/"
+     },
+     {
+      "title": "Website Conversion (CRO)",
+      "body": "Turn more of the visitors you already get into calls, bookings and enquiries, with faster pages, clearer next steps and simpler forms.",
+      "items": [
+       {
+        "text": "Call taps, bookings and form submissions tracked and tested in GA4"
+       },
+       {
+        "text": "Speed, calls to action and forms fixed on key pages"
+       },
+       {
+        "text": "Monthly report on enquiries against your starting baseline"
+       }
+      ],
+      "link_label": "Explore Website Conversion (CRO)",
+      "link_url": "/website-conversion/"
+     }
+    ]
+   },
+   {
+    "acf_fc_layout": "deliverables",
+    "anchor_id": "",
+    "heading": "How we work with every client",
+    "intro": "",
+    "cards": [
+     {
+      "title": "Findings in writing",
+      "body": "Every audit, scope and monthly report is written down and dated, and you keep a copy, so you can check our work against it."
+     },
+     {
+      "title": "Same questions every time",
+      "body": "We check an agreed, fixed set of questions, so each report compares like with like instead of picking out flattering results."
+     },
+     {
+      "title": "Policy-safe methods only",
+      "body": "No fake reviews, fake personas, hidden text, paid link schemes or spam. Only work that holds up with search engines and AI platforms."
+     },
+     {
+      "title": "Your approval first",
+      "body": "Changes to your website or public profiles go ahead only after you approve them, and every change is recorded in your report."
+     }
+    ],
+    "style": "numbered",
+    "columns": "4",
+    "inline_cta": false,
+    "inline_cta_text": "",
+    "inline_cta_link_label": ""
+   },
+   {
+    "acf_fc_layout": "booking_block",
+    "anchor_id": "",
+    "title": "",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "slug": "questions",
+  "path": "/questions/",
+  "title": "Questions",
+  "parent": "",
+  "settings": {
+   "meta_title": "Questions About AI Visibility (AEO/GEO) and CRO | RankinAI",
+   "meta_description": "Straight answers about AI visibility, website conversion and working with RankinAI: results, cost drivers, team, Teqdeft and how to start.",
+   "og_title": "",
+   "og_description": "",
+   "og_image": "",
+   "noindex": false,
+   "breadcrumb_label": "Questions",
+   "show_breadcrumb": true,
+   "show_prefooter": true,
+   "schema_type": "webpage",
+   "last_updated": "",
+   "last_updated_position": "hero"
+  },
+  "sections": [
+   {
+    "acf_fc_layout": "hero",
+    "anchor_id": "",
+    "variant": "page",
+    "eyebrow": "",
+    "heading": "Questions about RankinAI",
+    "lead": "",
+    "body": "Here are straight answers to the questions business owners ask us most about AI visibility, website conversion and working with RankinAI. Each answer starts with the short version. If yours isn't here, book a call and ask us directly, or request a visibility audit to see where your business stands today.",
+    "primary_cta": false,
+    "secondary_cta": false,
+    "ticks": [],
+    "visual": "none",
+    "visual_title": "",
+    "visual_items": [],
+    "bullets_intro": "",
+    "bullets": [],
+    "text_link_label": "",
+    "text_link_url": "",
+    "pills": [
+     {
+      "label": "AI visibility",
+      "anchor": "ai-visibility"
+     },
+     {
+      "label": "Website conversion",
+      "anchor": "website-conversion"
+     },
+     {
+      "label": "Working together",
+      "anchor": "working-together"
+     }
+    ],
+    "receipt": "",
+    "receipt_copy": "",
+    "list_intro": "",
+    "steps": [],
+    "outro": "",
+    "links": []
+   },
+   {
+    "acf_fc_layout": "faq",
+    "anchor_id": "ai-visibility",
+    "heading": "AI visibility",
+    "faq_schema": true,
+    "first_open": true,
+    "items": [
+     {
+      "question": "What does AEO/GEO mean?",
+      "answer": "AEO stands for answer engine optimization and GEO for generative engine optimization. Both describe work that makes a business easier for AI assistants and AI answer features to find, understand and cite, in assistants such as ChatGPT, Gemini, Perplexity, Microsoft Copilot and Claude, and in Google AI Overviews, alongside traditional search.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "How long does AI visibility work take to show results?",
+      "answer": "How long AI visibility work takes depends on what's broken and how often AI platforms refresh their sources. Fixes to crawler access and on-site facts can be checked as soon as they ship; changes in which businesses AI answers name usually take longer, because they depend on sources outside your site. We re-check the same questions on schedule, so you see exactly when things move.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "Do reviews and directory listings affect AI answers?",
+      "answer": "Yes, reviews and directory listings can shape AI answers, because AI tools often cite directories, review sites and profiles when they name businesses. Accurate, complete profiles and genuine reviews give them consistent facts to draw on. We list the sources AI tools cite for your questions so you know which profiles matter most, and we never use fake reviews or paid review schemes.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "Does schema markup help with AI visibility?",
+      "answer": "Schema markup helps by stating your key facts, such as your name, address, services and parent organization, in a format machines read reliably. It doesn't replace clear page copy or trusted third-party sources, but it removes ambiguity. We add and check Organization, FAQ and other relevant schema so it matches the visible text on your pages exactly.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "Can AI tools say wrong things about my business?",
+      "answer": "Yes, AI tools can repeat wrong or outdated facts about a business, such as an old address, a service you no longer offer or details mixed up with a similar name. We test brand questions across AI platforms, log each error with its evidence and likely source, and correct the pages and profiles behind it. Then we re-check to see whether the answer changes.",
+      "skip_in_schema": false
+     }
+    ],
+    "cta_every_n": 5,
+    "cta_text": "Still have a question?",
+    "link_label": "",
+    "link_url": "",
+    "related_label": "",
+    "related": []
+   },
+   {
+    "acf_fc_layout": "faq",
+    "anchor_id": "website-conversion",
+    "heading": "Website conversion",
+    "faq_schema": true,
+    "first_open": true,
+    "items": [
+     {
+      "question": "What is conversion rate optimization?",
+      "answer": "Conversion rate optimization is the work of getting more of your existing visitors to take the action you want, such as calling, booking or sending an enquiry. It covers page speed, clear messaging, obvious calls to action, simple forms and accurate tracking. The aim is more enquiries from the traffic you already have, measured against a real baseline.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "How do you measure website conversions?",
+      "answer": "We measure website conversions with Google Analytics 4 events for each action that matters to you: call taps, bookings, form submissions and clicks on key buttons. Before changing anything, we test that each event fires correctly and record a baseline. Every monthly report then compares the same events, so you can see which changes moved the numbers.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "Does page speed affect conversions?",
+      "answer": "Yes, page speed affects conversions, because visitors leave pages that load slowly or jump around while loading, especially on mobile. Speed also feeds Google's Core Web Vitals. We measure load time and layout stability on your key pages, fix the largest causes first, such as heavy images, scripts and fonts, and re-measure after each change.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "Which pages do you improve first?",
+      "answer": "We improve the pages closest to an enquiry first: usually your homepage, main service pages, contact page and any page with a form or booking link. Those pages carry the most buyer intent, so fixes there count most. Your analytics and our friction review decide the final order, and we agree it with you in writing before we start.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "How do AI visibility and CRO work together?",
+      "answer": "AI visibility gets your business named and your site cited when buyers ask AI tools for options; CRO makes sure those visitors enquire once they arrive. One without the other leaks value: being named means little if your site loses people, and a sharp site needs visitors. RankinAI runs both with the same team and reports on them side by side.",
+      "skip_in_schema": false
+     }
+    ],
+    "cta_every_n": 5,
+    "cta_text": "Still have a question?",
+    "link_label": "",
+    "link_url": "",
+    "related_label": "",
+    "related": []
+   },
+   {
+    "acf_fc_layout": "faq",
+    "anchor_id": "working-together",
+    "heading": "Working with RankinAI",
+    "faq_schema": true,
+    "first_open": true,
+    "items": [
+     {
+      "question": "What results can I expect from working with RankinAI?",
+      "answer": "We agree the work with you, check a fixed set of questions on the platforms in your plan, and report whether your business is named, whether your site is cited, which other firms and sources appear, and what changed between checks.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "How much does RankinAI cost?",
+      "answer": "RankinAI's cost depends on the scope: which services you need, how many buyer questions and AI platforms we track, and how much fixing your site and profiles need. We don't publish one price because scopes differ. After the first call and the visibility audit, you get a written scope with the cost before any work starts. See How we work for how engagements are scoped.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "Where is RankinAI's team based?",
+      "answer": "RankinAI is based in Zirakpur, Punjab, India, with an India-based delivery team and in-house technical SEO and CRO through parent company Teqdeft. We work with clients remotely: calls happen by video, and audits, scopes and reports arrive in writing. Our office address, email and phone number are listed on the contact page.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "What is RankinAI's relationship with Teqdeft?",
+      "answer": "Teqdeft is RankinAI's parent company. Teqdeft started in 2017; RankinAI started in 2025 and draws on Teqdeft for in-house technical SEO and CRO. For clients, that means crawler fixes, page speed, structured data and conversion work are handled within the same group, with RankinAI as your single point of contact.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "How do I get started with RankinAI?",
+      "answer": "To get started, book a call or request a visibility audit. On the call we learn about your business and agree the right first step; the audit gives you a written baseline and a ranked fix list. If you go ahead, we agree the scope in writing and begin with the fixes that matter most.",
+      "skip_in_schema": false
+     }
+    ],
+    "cta_every_n": 5,
+    "cta_text": "Still have a question?",
+    "link_label": "",
+    "link_url": "",
+    "related_label": "",
+    "related": []
+   },
+   {
+    "acf_fc_layout": "booking_block",
+    "anchor_id": "",
+    "title": "",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "slug": "contact",
+  "path": "/contact/",
+  "title": "Contact",
+  "parent": "",
+  "settings": {
+   "meta_title": "Contact RankinAI | Book a Call or Send a Message",
+   "meta_description": "Book a call with RankinAI or send a message. Office in Zirakpur, Punjab, India. Email hello@rankinai.com or call +91 906 9710 000.",
+   "og_title": "",
+   "og_description": "",
+   "og_image": "",
+   "noindex": false,
+   "breadcrumb_label": "Contact",
+   "show_breadcrumb": true,
+   "show_prefooter": true,
+   "schema_type": "contact",
+   "last_updated": "",
+   "last_updated_position": "none"
+  },
+  "sections": [
+   {
+    "acf_fc_layout": "hero",
+    "anchor_id": "",
+    "variant": "page",
+    "eyebrow": "",
+    "heading": "Contact RankinAI",
+    "lead": "",
+    "body": "The quickest way to talk to RankinAI is to book a call. You can also send a message using the form, email hello@rankinai.com or call +91 906 9710 000. Our office is in Zirakpur, Punjab, India, and we're backed by parent company Teqdeft, started in 2017, for in-house technical SEO and CRO.",
+    "primary_cta": false,
+    "secondary_cta": false,
+    "ticks": [],
+    "visual": "none",
+    "visual_title": "",
+    "visual_items": [],
+    "bullets_intro": "",
+    "bullets": [],
+    "text_link_label": "",
+    "text_link_url": "",
+    "pills": [],
+    "receipt": "",
+    "receipt_copy": "",
+    "list_intro": "",
+    "steps": [],
+    "outro": "",
+    "links": []
+   },
+   {
+    "acf_fc_layout": "contact_details",
+    "anchor_id": "contact-form",
+    "details_title": "Talk to us",
+    "address": "Office No. 303, Tricity Plaza, Zirakpur, Punjab 160104, India",
+    "email": "hello@rankinai.com",
+    "phone": "+91 906 9710 000",
+    "phone_href": "tel:+919069710000",
+    "linkedin_label": "LinkedIn: RankinAI",
+    "linkedin_url": "https://www.linkedin.com/company/rankinai/",
+    "teqdeft_line": "Backed by parent company Teqdeft, started in 2017",
+    "form_title": "Send a message",
+    "message_placeholder": "What would you like help with?",
+    "submit_label": "Send message",
+    "note_text": "We reply within one business day",
+    "note_link_label": "Privacy",
+    "confirmation": "Thanks, your message is in. We'll reply by email within one business day.",
+    "name_label": "Name",
+    "email_label": "Work email",
+    "website_label": "Website URL (optional)",
+    "message_label": "Message"
+   },
+   {
+    "acf_fc_layout": "faq",
+    "anchor_id": "",
+    "heading": "Before you get in touch",
+    "faq_schema": false,
+    "first_open": true,
+    "items": [
+     {
+      "question": "What should I include in my message?",
+      "answer": "Include your website address, what you'd like help with and anything that prompted you to get in touch, such as a competitor showing up in AI answers or a drop in enquiries. The more specific you are, the more useful our first reply will be. If you'd rather talk it through, book a call instead.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "Which time zone is RankinAI in?",
+      "answer": "RankinAI's team is based in Zirakpur, Punjab, India, and works on India Standard Time (IST). When you book a call, the booking calendar shows available times in your own time zone, so there's nothing to convert. Written work such as audits, scopes and reports arrives by email, so you can read it whenever suits you.",
+      "skip_in_schema": false
+     },
+     {
+      "question": "Should I book a call or send a message?",
+      "answer": "Book a call if you want to talk through your situation and leave with a clear next step. Send a message if your question is short, you want to share details or links first, or you'd prefer to start in writing. Both reach the same team, and either way we'll point you to the most useful next step.",
+      "skip_in_schema": false
+     }
+    ],
+    "cta_every_n": 0,
+    "cta_text": "",
+    "link_label": "",
+    "link_url": "",
+    "related_label": "",
+    "related": []
+   },
+   {
+    "acf_fc_layout": "booking_block",
+    "anchor_id": "",
+    "title": "",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "slug": "privacy",
+  "path": "/privacy/",
+  "title": "Privacy",
+  "parent": "",
+  "settings": {
+   "meta_title": "Privacy Policy | RankinAI",
+   "meta_description": "How RankinAI collects, uses and protects the information you share through rankinai.com, our forms and booked calls.",
+   "og_title": "",
+   "og_description": "",
+   "og_image": "",
+   "noindex": false,
+   "breadcrumb_label": "Privacy",
+   "show_breadcrumb": true,
+   "show_prefooter": false,
+   "schema_type": "webpage",
+   "last_updated": "",
+   "last_updated_position": "bottom"
+  },
+  "sections": [
+   {
+    "acf_fc_layout": "hero",
+    "anchor_id": "",
+    "variant": "page",
+    "eyebrow": "",
+    "heading": "Privacy policy",
+    "lead": "",
+    "body": "",
+    "primary_cta": false,
+    "secondary_cta": false,
+    "ticks": [],
+    "visual": "none",
+    "visual_title": "",
+    "visual_items": [],
+    "bullets_intro": "",
+    "bullets": [],
+    "text_link_label": "",
+    "text_link_url": "",
+    "pills": [],
+    "receipt": "",
+    "receipt_copy": "",
+    "list_intro": "",
+    "steps": [],
+    "outro": "",
+    "links": []
+   },
+   {
+    "acf_fc_layout": "rich_text",
+    "anchor_id": "",
+    "toc": true,
+    "toc_label": "On this page",
+    "content": "<h2>Who we are</h2>\n<p>RankinAI (rankinai.com) is an AEO/GEO agency based at Office No. 303, Tricity Plaza, Zirakpur, Punjab 160104, India. RankinAI is backed by parent company Teqdeft. Questions about this policy: hello@rankinai.com or +91 906 9710 000. [legal entity name and registration details]</p>\n<h2>What we collect</h2>\n<ul>\n<li><strong>Audit requests:</strong> your website URL and email, plus your name and question if you add them.</li>\n<li><strong>Contact messages:</strong> your name, work email, website URL (if given) and message.</li>\n<li><strong>Booked calls:</strong> the details you enter in our booking calendar (Calendly), such as name, email and the time you choose.</li>\n<li><strong>Website use:</strong> pages visited, device and browser type, approximate location and how you arrived, collected through Google Analytics 4 and similar tools. [list any other tools, e.g. Microsoft Clarity, if enabled]</li>\n<li><strong>Campaign data:</strong> UTM tags and click IDs attached to the link you followed, stored with your form submission.</li>\n</ul>\n<h2>How we use it</h2>\n<ul>\n<li>To reply to you, run the visibility audit you asked for and arrange calls.</li>\n<li>To deliver and report on work you've agreed to.</li>\n<li>To understand which pages and campaigns lead to enquiries, so we can improve the site.</li>\n<li>To keep the site and forms secure and filter spam.</li>\n</ul>\n<p>We don't sell your personal information.</p>\n<h2>Who we share it with</h2>\n<ul>\n<li>Service providers that run parts of our site and business, such as hosting, email, Calendly and Google Analytics, only as needed to provide their service.</li>\n<li>Parent company Teqdeft, where its in-house technical SEO and CRO team works on your engagement. [confirm Teqdeft data-sharing wording]</li>\n<li>Authorities, if the law requires it.</li>\n</ul>\n<h2>Cookies and analytics</h2>\n<p>We use cookies and similar technologies for analytics and to make the booking calendar work. Third-party tools load only when needed (for example, the booking calendar loads when you click \"Book a call\"). [cookie consent approach and tool: confirm]</p>\n<h2>How long we keep it</h2>\n<p>We keep enquiry and audit information for [retention period], and client project records for as long as our agreement and the law require. Analytics data follows the retention setting in Google Analytics [GA4 retention setting].</p>\n<h2>Your choices and rights</h2>\n<p>You can ask to see, correct or delete the personal information we hold about you, or object to how we use it, by emailing hello@rankinai.com. Depending on where you live, you may have further rights under local law. [jurisdiction-specific rights wording: confirm with legal review]</p>\n<h2>International transfers</h2>\n<p>We're based in India and our service providers may process data in other countries. We use providers that protect data with appropriate safeguards. [transfer mechanism wording: confirm]</p>\n<h2>Security</h2>\n<p>We use reasonable technical and organizational measures to protect your information, including encrypted connections (HTTPS) and restricted access.</p>\n<h2>Children</h2>\n<p>Our site and services are for businesses. We don't knowingly collect information from children.</p>\n<h2>Changes to this policy</h2>\n<p>We'll update this page when our practices change and change the date below.</p>"
+   }
+  ]
+ },
+ {
+  "slug": "terms",
+  "path": "/terms/",
+  "title": "Terms",
+  "parent": "",
+  "settings": {
+   "meta_title": "Terms of Service | RankinAI",
+   "meta_description": "The terms that apply when you use rankinai.com or work with RankinAI, including scope, approvals, AI platform limits and liability.",
+   "og_title": "",
+   "og_description": "",
+   "og_image": "",
+   "noindex": false,
+   "breadcrumb_label": "Terms",
+   "show_breadcrumb": true,
+   "show_prefooter": false,
+   "schema_type": "webpage",
+   "last_updated": "",
+   "last_updated_position": "bottom"
+  },
+  "sections": [
+   {
+    "acf_fc_layout": "hero",
+    "anchor_id": "",
+    "variant": "page",
+    "eyebrow": "",
+    "heading": "Terms of service",
+    "lead": "",
+    "body": "",
+    "primary_cta": false,
+    "secondary_cta": false,
+    "ticks": [],
+    "visual": "none",
+    "visual_title": "",
+    "visual_items": [],
+    "bullets_intro": "",
+    "bullets": [],
+    "text_link_label": "",
+    "text_link_url": "",
+    "pills": [],
+    "receipt": "",
+    "receipt_copy": "",
+    "list_intro": "",
+    "steps": [],
+    "outro": "",
+    "links": []
+   },
+   {
+    "acf_fc_layout": "rich_text",
+    "anchor_id": "",
+    "toc": true,
+    "toc_label": "On this page",
+    "content": "<h2>About these terms</h2>\n<p>These terms apply when you use rankinai.com or engage RankinAI (Office No. 303, Tricity Plaza, Zirakpur, Punjab 160104, India; hello@rankinai.com), backed by parent company Teqdeft. [legal entity name and registration details] If you sign a written scope or agreement with us, that document takes priority where it differs from these terms.</p>\n<h2>Our services</h2>\n<p>RankinAI provides AI visibility (AEO/GEO) and website conversion (CRO) services, including visibility audits, fixes, monitoring and reporting. What we deliver for you, the platforms and questions we check, and the reporting dates are set out in your written scope.</p>\n<h2>AI platforms and search engines are outside our control</h2>\n<p>AI assistants, AI search features and search engines are run by third parties that change their systems, sources and answers without notice. We do not guarantee that any AI assistant, AI feature or search engine will name, recommend, cite or rank your business, or any particular traffic, enquiries or revenue. Audit and report findings describe what we observed on the dates recorded; they are not predictions of future answers.</p>\n<h2>Your responsibilities</h2>\n<ul>\n<li>Give us accurate information about your business and timely access to the accounts and systems agreed in your scope.</li>\n<li>Review and approve changes before we make them to your website or public profiles.</li>\n<li>Make sure you have the right to share any content, data or access you give us.</li>\n</ul>\n<h2>Approvals and changes</h2>\n<p>We make changes to your website or public profiles only after your approval. Changes to scope are agreed in writing.</p>\n<h2>Fees and payment</h2>\n<p>Fees, billing dates and payment terms are set out in your written scope or invoice. [payment terms, late payment and refund wording: confirm]</p>\n<h2>Work product and ownership</h2>\n<p>[ownership and licence of reports, copy and code: confirm]. Third-party tools, platforms and data remain the property of their owners.</p>\n<h2>Confidentiality</h2>\n<p>We keep your non-public business information confidential and use it only to deliver your work, except where the law requires disclosure.</p>\n<h2>Methods we won't use</h2>\n<p>We don't use fake reviews, fake personas, hidden text, cloaking, paid link schemes or other tactics that break search engine or AI platform policies, even on request.</p>\n<h2>Limitation of liability</h2>\n<p>To the extent the law allows, our total liability for any claim relating to our services is limited to [liability cap, e.g. fees paid in the preceding period: confirm], and we're not liable for indirect or consequential losses, including lost profits or lost data.</p>\n<h2>Ending an engagement</h2>\n<p>[notice period and termination wording: confirm]</p>\n<h2>Website use</h2>\n<p>Content on rankinai.com is for general information. Don't misuse the site, its forms or its content.</p>\n<h2>Governing law</h2>\n<p>These terms are governed by [governing law and courts: confirm].</p>\n<h2>Changes to these terms</h2>\n<p>We may update these terms. The date below shows the latest version; changes don't affect a signed scope already in force.</p>"
+   }
+  ]
+ }
+]

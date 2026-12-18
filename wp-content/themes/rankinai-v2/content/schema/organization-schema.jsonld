@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://rankinai.com/#organization",
+  "name": "RankinAI",
+  "url": "https://rankinai.com/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://rankinai.com/wp-content/themes/rankinai-v2/assets/img/logo-512.png",
+    "width": 512,
+    "height": 512,
+    "caption": "RankinAI"
+  },
+  "image": "https://rankinai.com/wp-content/themes/rankinai-v2/assets/img/logo-512.png",
+  "description": "RankinAI (rankinai.com) is an AEO/GEO agency based in Zirakpur, Punjab, India, with an India-based delivery team. It helps businesses get recommended in AI answers and fix conversion rate optimization (CRO). RankinAI started in 2025 and is backed by parent company Teqdeft, which started in 2017, for in-house technical SEO and CRO.",
+  "email": "hello@rankinai.com",
+  "telephone": "+91 906 9710 000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Office No. 303, Tricity Plaza",
+    "addressLocality": "Zirakpur",
+    "addressRegion": "Punjab",
+    "postalCode": "160104",
+    "addressCountry": "IN"
+  },
+  "knowsAbout": [
+    "Answer Engine Optimization (AEO)",
+    "Generative Engine Optimization (GEO)",
+    "AI search visibility",
+    "Getting recommended in AI answers",
+    "Conversion rate optimization (CRO)",
+    "Technical SEO",
+    "Search engine optimization",
+    "Local search visibility"
+  ],
+  "founder": [
+    {
+      "@type": "Person",
+      "@id": "https://rankinai.com/about/#kulwant-singh",
+      "name": "Kulwant Singh",
+      "jobTitle": "Founder",
+      "url": "https://rankinai.com/about/",
+      "sameAs": [
+        "https://www.linkedin.com/in/kulwant-rankinai/"
+      ],
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://rankinai.com/wp-content/themes/rankinai-v2/assets/img/kulwant-singh-headshot-800.jpg",
+        "width": 800,
+        "height": 800,
+        "caption": "Kulwant Singh, Founder of RankinAI"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://rankinai.com/about/#reena-devi",
+      "name": "Reena Devi",
+      "jobTitle": "Co-founder"
+    }
+  ],
+  "foundingDate": "2025-09",
+  "parentOrganization": {
+    "@type": "Organization",
+    "@id": "https://teqdeft.com/#organization",
+    "name": "Teqdeft",
+    "url": "https://teqdeft.com/",
+    "foundingDate": "2017"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/rankinai/"
+  ]
+}

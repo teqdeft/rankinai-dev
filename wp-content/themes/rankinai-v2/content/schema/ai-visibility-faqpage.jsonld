@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://rankinai.com/ai-visibility/#faq",
+  "url": "https://rankinai.com/ai-visibility/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I get cited in Google AI Overviews?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "To get cited in Google AI Overviews, make sure Google can crawl and index your key pages, answer common buyer questions clearly in plain text near the top of the page, and keep your facts consistent across your site and profiles. AI Overviews link to pages Google already indexes, so solid technical SEO and specific answers come first. We check which of your questions show an AI Overview and which sources it cites."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does an AEO/GEO agency do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An AEO/GEO agency makes your business easier for AI assistants and AI search features to find, understand and cite. At RankinAI that means checking a fixed set of buyer questions across AI platforms, fixing crawler access and plain-HTML facts, correcting wrong or mismatched details, building presence on the sources AI tools cite, and reporting each month on where you're named and cited."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should a business do to get mentioned by Perplexity and Gemini?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A business that wants mentions in Perplexity and Gemini should make its website easy to crawl and quote, publish clear answers to the questions buyers ask, and be present and accurate on the sources those tools cite. Perplexity shows its sources with each answer, so checking which sites it cites for your questions shows where to focus. Gemini draws on Google Search, so your Google presence matters too."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is AI visibility different from SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SEO aims to rank your pages in search results; AI visibility aims to get your business named and your site cited inside AI answers. The two overlap, because AI tools lean on crawlable, well-structured pages and trusted sources. The difference is what we measure: instead of positions, we track whether you're named, whether you're cited and which sources appear for a fixed set of buyer questions."
+      }
+    }
+  ]
+}

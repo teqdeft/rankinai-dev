@@ -1,0 +1,4 @@
+# Build files and bundled copy: read by PHP, never served.
+<IfModule mod_authz_core.c>
+	Require all denied
+</IfModule>
